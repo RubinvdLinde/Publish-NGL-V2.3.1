@@ -1,0 +1,2432 @@
+{
+  "1": {
+    "cover": "001 - 13 Sentinels Aegis Rim [NS].png",
+    "version": "571b10cb58",
+    "hash": "571b10cb58f5",
+    "bytes": 783359,
+    "thumbnail": "1.webp",
+    "thumbnailBytes": 20438,
+    "width": 600,
+    "height": 900
+  },
+  "2": {
+    "cover": "002 - 8 Doors Arum's Afterlife Adventure [NS].jpg",
+    "version": "393a3e64fa",
+    "hash": "393a3e64fa88",
+    "bytes": 185213,
+    "thumbnail": "2.webp",
+    "thumbnailBytes": 16390,
+    "width": 600,
+    "height": 900
+  },
+  "3": {
+    "cover": "003 - A Highland Song [NS].png",
+    "version": "428fda4bb1",
+    "hash": "428fda4bb1da",
+    "bytes": 487975,
+    "thumbnail": "3.webp",
+    "thumbnailBytes": 11506,
+    "width": 600,
+    "height": 900
+  },
+  "4": {
+    "cover": "004 - A Short Hike [NS].png",
+    "version": "6cec91117a",
+    "hash": "6cec91117a01",
+    "bytes": 20369,
+    "thumbnail": "4.webp",
+    "thumbnailBytes": 8472,
+    "width": 300,
+    "height": 450
+  },
+  "5": {
+    "cover": "005 - A Space for the Unbound [NS].jpg",
+    "version": "44bb6da318",
+    "hash": "44bb6da318bf",
+    "bytes": 430226,
+    "thumbnail": "5.webp",
+    "thumbnailBytes": 18838,
+    "width": 600,
+    "height": 900
+  },
+  "6": {
+    "cover": "006 - Absolum [NS].png",
+    "version": "018ac17b9c",
+    "hash": "018ac17b9ce1",
+    "bytes": 680751,
+    "thumbnail": "6.webp",
+    "thumbnailBytes": 18974,
+    "width": 600,
+    "height": 900
+  },
+  "7": {
+    "cover": "007 - Abzu [NS].png",
+    "version": "c392cc1eff",
+    "hash": "c392cc1eff2f",
+    "bytes": 29398,
+    "thumbnail": "7.webp",
+    "thumbnailBytes": 11110,
+    "width": 452,
+    "height": 678
+  },
+  "8": {
+    "cover": "008 - Animal Crossing New Horizons Switch 2 Edition [NS2].png",
+    "version": "985980be66",
+    "hash": "985980be667f",
+    "bytes": 867380,
+    "thumbnail": "8.webp",
+    "thumbnailBytes": 24458,
+    "width": 600,
+    "height": 900
+  },
+  "9": {
+    "cover": "009 - Animal Well [NS].png",
+    "version": "64471cb74a",
+    "hash": "64471cb74a9d",
+    "bytes": 1168274,
+    "thumbnail": "9.webp",
+    "thumbnailBytes": 16384,
+    "width": 600,
+    "height": 900
+  },
+  "10": {
+    "cover": "010 - ANNO mutationem [NS].jpg",
+    "version": "66a6181680",
+    "hash": "66a61816809e",
+    "bytes": 117410,
+    "thumbnail": "10.webp",
+    "thumbnailBytes": 16756,
+    "width": 600,
+    "height": 900
+  },
+  "11": {
+    "cover": "011 - Arise [NS].png",
+    "version": "6004a9e9a0",
+    "hash": "6004a9e9a074",
+    "bytes": 11903,
+    "thumbnail": "11.webp",
+    "thumbnailBytes": 7192,
+    "width": 300,
+    "height": 450
+  },
+  "12": {
+    "cover": "012 - Bakeru [NS].png",
+    "version": "323441ebb3",
+    "hash": "323441ebb38e",
+    "bytes": 992361,
+    "thumbnail": "12.webp",
+    "thumbnailBytes": 38986,
+    "width": 600,
+    "height": 900
+  },
+  "13": {
+    "cover": "013 - Biomorph [NS].jpg",
+    "version": "8dcf9ebb4e",
+    "hash": "8dcf9ebb4e02",
+    "bytes": 86838,
+    "thumbnail": "13.webp",
+    "thumbnailBytes": 11744,
+    "width": 600,
+    "height": 900
+  },
+  "14": {
+    "cover": "014 - Blazblue Entropy Effect X [NS].png",
+    "version": "b2c77735e7",
+    "hash": "b2c77735e767",
+    "bytes": 874597,
+    "thumbnail": "14.webp",
+    "thumbnailBytes": 18642,
+    "width": 600,
+    "height": 900
+  },
+  "15": {
+    "cover": "015 - Blue Fire [NS].png",
+    "version": "b3aff54c43",
+    "hash": "b3aff54c43d0",
+    "bytes": 13902,
+    "thumbnail": "15.webp",
+    "thumbnailBytes": 11428,
+    "width": 250,
+    "height": 375
+  },
+  "16": {
+    "cover": "016 - Bo Path of the Teal Lotus [NS].jpg",
+    "version": "dba18224c8",
+    "hash": "dba18224c876",
+    "bytes": 186789,
+    "thumbnail": "16.webp",
+    "thumbnailBytes": 21290,
+    "width": 600,
+    "height": 900
+  },
+  "17": {
+    "cover": "017 - Captain Toad Treasure Tracker [NS].png",
+    "version": "cd53cec34b",
+    "hash": "cd53cec34be7",
+    "bytes": 774661,
+    "thumbnail": "17.webp",
+    "thumbnailBytes": 19488,
+    "width": 600,
+    "height": 900
+  },
+  "18": {
+    "cover": "018 - CarDriftXOnline [NS].jpg",
+    "version": "1805569ee6",
+    "hash": "1805569ee6a8",
+    "bytes": 13269,
+    "thumbnail": "18.webp",
+    "thumbnailBytes": 14336,
+    "width": 264,
+    "height": 352
+  },
+  "19": {
+    "cover": "019 - Cat quest 3 [NS].png",
+    "version": "b0f12714e9",
+    "hash": "b0f12714e9d1",
+    "bytes": 766519,
+    "thumbnail": "19.webp",
+    "thumbnailBytes": 22402,
+    "width": 600,
+    "height": 900
+  },
+  "20": {
+    "cover": "020 - Cocoon [NS].png",
+    "version": "da92974404",
+    "hash": "da92974404c7",
+    "bytes": 626832,
+    "thumbnail": "20.webp",
+    "thumbnailBytes": 10584,
+    "width": 600,
+    "height": 900
+  },
+  "21": {
+    "cover": "021 - Cult of the Lamb [NS].png",
+    "version": "f71b25654c",
+    "hash": "f71b25654cd6",
+    "bytes": 31157,
+    "thumbnail": "21.webp",
+    "thumbnailBytes": 23068,
+    "width": 300,
+    "height": 450
+  },
+  "22": {
+    "cover": "022 - Cuphead [NS].png",
+    "version": "c227d76f61",
+    "hash": "c227d76f6198",
+    "bytes": 574142,
+    "thumbnail": "22.webp",
+    "thumbnailBytes": 18990,
+    "width": 600,
+    "height": 900
+  },
+  "23": {
+    "cover": "023 - Dave the Diver [NS].png",
+    "version": "e92a8c294b",
+    "hash": "e92a8c294b88",
+    "bytes": 492322,
+    "thumbnail": "23.webp",
+    "thumbnailBytes": 13518,
+    "width": 600,
+    "height": 900
+  },
+  "24": {
+    "cover": "024 - Death's Door [NS].png",
+    "version": "05865b8967",
+    "hash": "05865b8967b2",
+    "bytes": 23752,
+    "thumbnail": "24.webp",
+    "thumbnailBytes": 18786,
+    "width": 300,
+    "height": 450
+  },
+  "25": {
+    "cover": "025 - Donkey Kong Bananza [NS2].png",
+    "version": "47b39400e0",
+    "hash": "47b39400e0ca",
+    "bytes": 1000294,
+    "thumbnail": "25.webp",
+    "thumbnailBytes": 32232,
+    "width": 600,
+    "height": 900
+  },
+  "26": {
+    "cover": "026 - Donkey Kong Barrel Blast [WII].png",
+    "version": "6f25b06b8d",
+    "hash": "6f25b06b8dd9",
+    "bytes": 634966,
+    "thumbnail": "26.webp",
+    "thumbnailBytes": 19100,
+    "width": 600,
+    "height": 900
+  },
+  "27": {
+    "cover": "027 - Donkey Kong Country [SNES].png",
+    "version": "cce90d4cd0",
+    "hash": "cce90d4cd042",
+    "bytes": 1103277,
+    "thumbnail": "27.webp",
+    "thumbnailBytes": 25576,
+    "width": 600,
+    "height": 900
+  },
+  "28": {
+    "cover": "028 - Donkey Kong Country 2 Diddy's Kong Quest [SNES].png",
+    "version": "29822ae796",
+    "hash": "29822ae7962d",
+    "bytes": 1134042,
+    "thumbnail": "28.webp",
+    "thumbnailBytes": 29678,
+    "width": 600,
+    "height": 900
+  },
+  "29": {
+    "cover": "029 - Donkey Kong Country 3 Dixie Kong's Double Trouble! [SNES].png",
+    "version": "ab40a7ef9d",
+    "hash": "ab40a7ef9dd0",
+    "bytes": 820328,
+    "thumbnail": "29.webp",
+    "thumbnailBytes": 32400,
+    "width": 600,
+    "height": 900
+  },
+  "30": {
+    "cover": "030 - Donkey Kong Country Returns HD [NS].png",
+    "version": "c2879cb685",
+    "hash": "c2879cb6853c",
+    "bytes": 925856,
+    "thumbnail": "30.webp",
+    "thumbnailBytes": 29346,
+    "width": 600,
+    "height": 900
+  },
+  "31": {
+    "cover": "031 - Donkey Kong Country Tropical Freeze [NS].png",
+    "version": "019cbea56d",
+    "hash": "019cbea56df4",
+    "bytes": 987338,
+    "thumbnail": "31.webp",
+    "thumbnailBytes": 28848,
+    "width": 600,
+    "height": 900
+  },
+  "32": {
+    "cover": "032 - Donkey Kong Jungle Beat [GC].png",
+    "version": "d7cdb3e0a7",
+    "hash": "d7cdb3e0a7fc",
+    "bytes": 954666,
+    "thumbnail": "32.webp",
+    "thumbnailBytes": 23094,
+    "width": 600,
+    "height": 900
+  },
+  "33": {
+    "cover": "033 - Donkey Konga [GC].png",
+    "version": "299cd1daa7",
+    "hash": "299cd1daa710",
+    "bytes": 578898,
+    "thumbnail": "33.webp",
+    "thumbnailBytes": 16932,
+    "width": 600,
+    "height": 900
+  },
+  "34": {
+    "cover": "034 - Donkey Konga 2 [GC].png",
+    "version": "aa547545da",
+    "hash": "aa547545da8f",
+    "bytes": 660756,
+    "thumbnail": "34.webp",
+    "thumbnailBytes": 26892,
+    "width": 600,
+    "height": 900
+  },
+  "35": {
+    "cover": "035 - Donkey Konga 3 [GC].png",
+    "version": "b595f55e8f",
+    "hash": "b595f55e8f70",
+    "bytes": 706660,
+    "thumbnail": "35.webp",
+    "thumbnailBytes": 18964,
+    "width": 600,
+    "height": 900
+  },
+  "36": {
+    "cover": "036 - Dragon Loop [NS].png",
+    "version": "03bd6b1dd8",
+    "hash": "03bd6b1dd87d",
+    "bytes": 40989,
+    "thumbnail": "36.webp",
+    "thumbnailBytes": 13086,
+    "width": 452,
+    "height": 678
+  },
+  "37": {
+    "cover": "037 - Dredge [NS].png",
+    "version": "9163074035",
+    "hash": "9163074035a8",
+    "bytes": 19951,
+    "thumbnail": "37.webp",
+    "thumbnailBytes": 12216,
+    "width": 300,
+    "height": 450
+  },
+  "38": {
+    "cover": "038 - Earthbound [SNES].png",
+    "version": "55ea78fabc",
+    "hash": "55ea78fabc32",
+    "bytes": 13622,
+    "thumbnail": "38.webp",
+    "thumbnailBytes": 8180,
+    "width": 250,
+    "height": 452
+  },
+  "39": {
+    "cover": "039 - Eastward [NS].png",
+    "version": "0a69c4e78e",
+    "hash": "0a69c4e78e84",
+    "bytes": 432380,
+    "thumbnail": "39.webp",
+    "thumbnailBytes": 15236,
+    "width": 600,
+    "height": 900
+  },
+  "40": {
+    "cover": "040 - Elypse [NS].png",
+    "version": "1f6ddc25fe",
+    "hash": "1f6ddc25fe0b",
+    "bytes": 16301,
+    "thumbnail": "40.webp",
+    "thumbnailBytes": 9768,
+    "width": 300,
+    "height": 450
+  },
+  "41": {
+    "cover": "041 - Ender Lilies Quietus of the Knights [NS].png",
+    "version": "639d1adb2b",
+    "hash": "639d1adb2b8a",
+    "bytes": 26917,
+    "thumbnail": "41.webp",
+    "thumbnailBytes": 14052,
+    "width": 447,
+    "height": 447
+  },
+  "42": {
+    "cover": "042 - Ender Magnolia Bloom in the Mist [NS].png",
+    "version": "9f3a7aeb43",
+    "hash": "9f3a7aeb4398",
+    "bytes": 478995,
+    "thumbnail": "42.webp",
+    "thumbnailBytes": 9456,
+    "width": 600,
+    "height": 900
+  },
+  "43": {
+    "cover": "043 - FAR Changing Tides [NS].jpg",
+    "version": "114059bf20",
+    "hash": "114059bf208c",
+    "bytes": 18497,
+    "thumbnail": "43.webp",
+    "thumbnailBytes": 14320,
+    "width": 300,
+    "height": 450
+  },
+  "44": {
+    "cover": "044 - FAR Lone Sails [NS].jpg",
+    "version": "be63619f12",
+    "hash": "be63619f121b",
+    "bytes": 161724,
+    "thumbnail": "44.webp",
+    "thumbnailBytes": 11486,
+    "width": 600,
+    "height": 900
+  },
+  "45": {
+    "cover": "045 - Folly of the Wizards.jpg",
+    "version": "03a24d2253",
+    "hash": "03a24d2253a9",
+    "bytes": 43583,
+    "thumbnail": "45.webp",
+    "thumbnailBytes": 16918,
+    "width": 387,
+    "height": 516
+  },
+  "46": {
+    "cover": "046 - F-Zero [SNES].jpg",
+    "version": "d6e3fa70ee",
+    "hash": "d6e3fa70eee1",
+    "bytes": 594702,
+    "thumbnail": "46.webp",
+    "thumbnailBytes": 32512,
+    "width": 600,
+    "height": 900
+  },
+  "47": {
+    "cover": "047 - F-Zero GX [GC].png",
+    "version": "b2e7b71e12",
+    "hash": "b2e7b71e126f",
+    "bytes": 870112,
+    "thumbnail": "47.webp",
+    "thumbnailBytes": 19516,
+    "width": 600,
+    "height": 900
+  },
+  "48": {
+    "cover": "048 - Gibbon Beyond the Trees [NS].png",
+    "version": "ff47d642f0",
+    "hash": "ff47d642f005",
+    "bytes": 659310,
+    "thumbnail": "48.webp",
+    "thumbnailBytes": 14276,
+    "width": 600,
+    "height": 900
+  },
+  "49": {
+    "cover": "049 - Gimmick 2 [NS].jpg",
+    "version": "e49e6ee7d9",
+    "hash": "e49e6ee7d923",
+    "bytes": 23483,
+    "thumbnail": "49.webp",
+    "thumbnailBytes": 15994,
+    "width": 300,
+    "height": 450
+  },
+  "50": {
+    "cover": "050 - Greak [NS].jpg",
+    "version": "804f4d3f28",
+    "hash": "804f4d3f280b",
+    "bytes": 162379,
+    "thumbnail": "50.webp",
+    "thumbnailBytes": 15956,
+    "width": 600,
+    "height": 900
+  },
+  "51": {
+    "cover": "051 - Gris [NS].png",
+    "version": "7736bab45d",
+    "hash": "7736bab45dfc",
+    "bytes": 640489,
+    "thumbnail": "51.webp",
+    "thumbnailBytes": 13894,
+    "width": 600,
+    "height": 900
+  },
+  "52": {
+    "cover": "052 - Have A Nice Death [NS].png",
+    "version": "9c1953a7b4",
+    "hash": "9c1953a7b476",
+    "bytes": 22244,
+    "thumbnail": "52.webp",
+    "thumbnailBytes": 16092,
+    "width": 300,
+    "height": 450
+  },
+  "53": {
+    "cover": "053 - HOA [NS].png",
+    "version": "ed3a0b7c46",
+    "hash": "ed3a0b7c4677",
+    "bytes": 924696,
+    "thumbnail": "53.webp",
+    "thumbnailBytes": 13364,
+    "width": 600,
+    "height": 900
+  },
+  "54": {
+    "cover": "054 - Hollow Knight [NS].png",
+    "version": "a34ea47dd0",
+    "hash": "a34ea47dd04d",
+    "bytes": 779904,
+    "thumbnail": "54.webp",
+    "thumbnailBytes": 19846,
+    "width": 600,
+    "height": 900
+  },
+  "55": {
+    "cover": "055 - Hyrule Warrios Age of Calamity [NS].png",
+    "version": "ae23687443",
+    "hash": "ae2368744300",
+    "bytes": 913830,
+    "thumbnail": "55.webp",
+    "thumbnailBytes": 24830,
+    "width": 600,
+    "height": 900
+  },
+  "56": {
+    "cover": "056 - Hyrule Warrios Age of Imprisonment [NS2].png",
+    "version": "8465ab83fd",
+    "hash": "8465ab83fdbc",
+    "bytes": 56362,
+    "thumbnail": "56.webp",
+    "thumbnailBytes": 26898,
+    "width": 480,
+    "height": 640
+  },
+  "57": {
+    "cover": "057 - Inside [NS].png",
+    "version": "ccefd643d6",
+    "hash": "ccefd643d6c4",
+    "bytes": 7000,
+    "thumbnail": "57.webp",
+    "thumbnailBytes": 2788,
+    "width": 250,
+    "height": 375
+  },
+  "58": {
+    "cover": "058 - KeyWe [NS].png",
+    "version": "31da2d2312",
+    "hash": "31da2d2312ec",
+    "bytes": 938676,
+    "thumbnail": "58.webp",
+    "thumbnailBytes": 23884,
+    "width": 600,
+    "height": 900
+  },
+  "59": {
+    "cover": "059 - Kirby Air Ride [GC].png",
+    "version": "13a1e3ec6c",
+    "hash": "13a1e3ec6c60",
+    "bytes": 666804,
+    "thumbnail": "59.webp",
+    "thumbnailBytes": 16040,
+    "width": 600,
+    "height": 900
+  },
+  "60": {
+    "cover": "060 - Kirby Air Riders [NS2].png",
+    "version": "7629b2f7cf",
+    "hash": "7629b2f7cff7",
+    "bytes": 903851,
+    "thumbnail": "60.webp",
+    "thumbnailBytes": 26134,
+    "width": 600,
+    "height": 900
+  },
+  "61": {
+    "cover": "061 - Kirby and Rainbow Curse [WiiU].png",
+    "version": "24069699f4",
+    "hash": "24069699f4ee",
+    "bytes": 71494,
+    "thumbnail": "61.webp",
+    "thumbnailBytes": 23224,
+    "width": 452,
+    "height": 678
+  },
+  "62": {
+    "cover": "062 - Kirby and the Forgotten Land [NS].png",
+    "version": "ea89441cfc",
+    "hash": "ea89441cfc05",
+    "bytes": 773664,
+    "thumbnail": "62.webp",
+    "thumbnailBytes": 23252,
+    "width": 600,
+    "height": 900
+  },
+  "63": {
+    "cover": "063 - Kirby and the Forgotten Land - Star-Crossed World [NS2].png",
+    "version": "d2dd5030d7",
+    "hash": "d2dd5030d727",
+    "bytes": 995129,
+    "thumbnail": "63.webp",
+    "thumbnailBytes": 31912,
+    "width": 600,
+    "height": 900
+  },
+  "64": {
+    "cover": "064 - Kirby Epic Yarn [Wii].png",
+    "version": "b54892ee4d",
+    "hash": "b54892ee4d8c",
+    "bytes": 1120489,
+    "thumbnail": "64.webp",
+    "thumbnailBytes": 29256,
+    "width": 600,
+    "height": 900
+  },
+  "65": {
+    "cover": "065 - Kirby Star Allies [NS].png",
+    "version": "7e31d4c654",
+    "hash": "7e31d4c65439",
+    "bytes": 723296,
+    "thumbnail": "65.webp",
+    "thumbnailBytes": 22102,
+    "width": 600,
+    "height": 900
+  },
+  "66": {
+    "cover": "066 - Kirby Super Star [SNES].png",
+    "version": "adc3721f9b",
+    "hash": "adc3721f9b7e",
+    "bytes": 33524,
+    "thumbnail": "66.webp",
+    "thumbnailBytes": 30344,
+    "width": 250,
+    "height": 452
+  },
+  "67": {
+    "cover": "067 - Kirby Tilt 'n' Tumble [GB].png",
+    "version": "28a10611ee",
+    "hash": "28a10611ee94",
+    "bytes": 504204,
+    "thumbnail": "67.webp",
+    "thumbnailBytes": 15446,
+    "width": 600,
+    "height": 900
+  },
+  "68": {
+    "cover": "068 - Kirby's Dream Collection (20th Anniversary) [WII].png",
+    "version": "1feb5f0e96",
+    "hash": "1feb5f0e9627",
+    "bytes": 1148309,
+    "thumbnail": "68.webp",
+    "thumbnailBytes": 39908,
+    "width": 600,
+    "height": 900
+  },
+  "69": {
+    "cover": "069 - Kirby's Dream Course [SNES].png",
+    "version": "2eb43a2036",
+    "hash": "2eb43a2036cf",
+    "bytes": 18894,
+    "thumbnail": "69.webp",
+    "thumbnailBytes": 23482,
+    "width": 168,
+    "height": 301
+  },
+  "70": {
+    "cover": "070 - Kirby's Dream Land 3 [SNES].png",
+    "version": "88cd4e152b",
+    "hash": "88cd4e152b2d",
+    "bytes": 979789,
+    "thumbnail": "70.webp",
+    "thumbnailBytes": 23330,
+    "width": 600,
+    "height": 900
+  },
+  "71": {
+    "cover": "071 - Kirby's Return to Dreamland Deluxe [NS].jpg",
+    "version": "39169d6592",
+    "hash": "39169d6592c8",
+    "bytes": 197625,
+    "thumbnail": "71.webp",
+    "thumbnailBytes": 28324,
+    "width": 600,
+    "height": 900
+  },
+  "72": {
+    "cover": "072 - Laika Aged Through Blood [NS].png",
+    "version": "ed98d9e7b2",
+    "hash": "ed98d9e7b287",
+    "bytes": 769760,
+    "thumbnail": "72.webp",
+    "thumbnailBytes": 24110,
+    "width": 600,
+    "height": 900
+  },
+  "73": {
+    "cover": "073 - Lego City Undercover [NS].jpg",
+    "version": "a40cf2d306",
+    "hash": "a40cf2d30679",
+    "bytes": 334662,
+    "thumbnail": "73.webp",
+    "thumbnailBytes": 22602,
+    "width": 600,
+    "height": 900
+  },
+  "74": {
+    "cover": "074 - Limbo [NS].png",
+    "version": "e6928cfda4",
+    "hash": "e6928cfda4c6",
+    "bytes": 141523,
+    "thumbnail": "74.webp",
+    "thumbnailBytes": 3360,
+    "width": 600,
+    "height": 900
+  },
+  "75": {
+    "cover": "075 - Little Kitty Big City [NS].png",
+    "version": "aad5e05f4e",
+    "hash": "aad5e05f4e95",
+    "bytes": 845048,
+    "thumbnail": "75.webp",
+    "thumbnailBytes": 17296,
+    "width": 600,
+    "height": 900
+  },
+  "76": {
+    "cover": "076 - Little Nightmares [NS].jpg",
+    "version": "e0731c8f1a",
+    "hash": "e0731c8f1a5c",
+    "bytes": 130674,
+    "thumbnail": "76.webp",
+    "thumbnailBytes": 12462,
+    "width": 600,
+    "height": 900
+  },
+  "77": {
+    "cover": "077 - Little Nightmares 2 [NS].png",
+    "version": "7295a27151",
+    "hash": "7295a27151b7",
+    "bytes": 491004,
+    "thumbnail": "77.webp",
+    "thumbnailBytes": 9628,
+    "width": 600,
+    "height": 900
+  },
+  "78": {
+    "cover": "078 - Little Nightmares 3 [NS].png",
+    "version": "a12c5c4611",
+    "hash": "a12c5c4611c2",
+    "bytes": 762500,
+    "thumbnail": "78.webp",
+    "thumbnailBytes": 15318,
+    "width": 600,
+    "height": 900
+  },
+  "79": {
+    "cover": "079 - Luigi's Mansion [GC].png",
+    "version": "e8de103034",
+    "hash": "e8de10303481",
+    "bytes": 607844,
+    "thumbnail": "79.webp",
+    "thumbnailBytes": 15636,
+    "width": 600,
+    "height": 900
+  },
+  "80": {
+    "cover": "080 - Luigi's Mansion 2 [NS].png",
+    "version": "f225882160",
+    "hash": "f225882160d7",
+    "bytes": 46759,
+    "thumbnail": "80.webp",
+    "thumbnailBytes": 15306,
+    "width": 452,
+    "height": 678
+  },
+  "81": {
+    "cover": "081 - Luigi's Mansion 3 [NS].png",
+    "version": "8ce19ca9c2",
+    "hash": "8ce19ca9c293",
+    "bytes": 41305,
+    "thumbnail": "81.webp",
+    "thumbnailBytes": 18132,
+    "width": 452,
+    "height": 678
+  },
+  "82": {
+    "cover": "082 - Mario & Sconic at the Olympic Games Tokyo 2020 [NS].png",
+    "version": "3105f5b81e",
+    "hash": "3105f5b81e40",
+    "bytes": 768819,
+    "thumbnail": "82.webp",
+    "thumbnailBytes": 21872,
+    "width": 600,
+    "height": 900
+  },
+  "83": {
+    "cover": "083 - Mario + Rabbids Sparks of Hope [NS].png",
+    "version": "f78f089ee4",
+    "hash": "f78f089ee427",
+    "bytes": 921050,
+    "thumbnail": "83.webp",
+    "thumbnailBytes": 26932,
+    "width": 600,
+    "height": 900
+  },
+  "84": {
+    "cover": "084 - Mario Aces [NS].png",
+    "version": "c4a3664b5f",
+    "hash": "c4a3664b5f50",
+    "bytes": 961624,
+    "thumbnail": "84.webp",
+    "thumbnailBytes": 27908,
+    "width": 600,
+    "height": 900
+  },
+  "85": {
+    "cover": "085 - Mario and Luigi Brothership [NS].png",
+    "version": "1e9ab2c454",
+    "hash": "1e9ab2c45498",
+    "bytes": 69979,
+    "thumbnail": "85.webp",
+    "thumbnailBytes": 21406,
+    "width": 452,
+    "height": 678
+  },
+  "86": {
+    "cover": "086 - Mario Golf Super Rush [NS].png",
+    "version": "95b4e33cd3",
+    "hash": "95b4e33cd314",
+    "bytes": 1105940,
+    "thumbnail": "86.webp",
+    "thumbnailBytes": 27834,
+    "width": 600,
+    "height": 900
+  },
+  "87": {
+    "cover": "087 - Mario Golf Toadstool Tour [GC].png",
+    "version": "06d7ca5385",
+    "hash": "06d7ca5385e7",
+    "bytes": 816197,
+    "thumbnail": "87.webp",
+    "thumbnailBytes": 17540,
+    "width": 600,
+    "height": 900
+  },
+  "88": {
+    "cover": "088 - Mario Kart 8 Deluxe + DLC's [NS].png",
+    "version": "bea58fd3e5",
+    "hash": "bea58fd3e5fc",
+    "bytes": 1003246,
+    "thumbnail": "88.webp",
+    "thumbnailBytes": 31168,
+    "width": 600,
+    "height": 900
+  },
+  "89": {
+    "cover": "089 - Mario Kart World [NS2].png",
+    "version": "4df0ee6d9f",
+    "hash": "4df0ee6d9f5d",
+    "bytes": 977729,
+    "thumbnail": "89.webp",
+    "thumbnailBytes": 28702,
+    "width": 600,
+    "height": 900
+  },
+  "90": {
+    "cover": "090 - Mario Kart Double Dash [GC].png",
+    "version": "b671671c08",
+    "hash": "b671671c0860",
+    "bytes": 833287,
+    "thumbnail": "90.webp",
+    "thumbnailBytes": 21504,
+    "width": 600,
+    "height": 900
+  },
+  "91": {
+    "cover": "091 - Mario Party 4 [GC].png",
+    "version": "e545d7cf24",
+    "hash": "e545d7cf24a2",
+    "bytes": 2856576,
+    "thumbnail": "91.webp",
+    "thumbnailBytes": 27116,
+    "width": 600,
+    "height": 900
+  },
+  "92": {
+    "cover": "092 - Mario Party 5 [GC].png",
+    "version": "e79b34704e",
+    "hash": "e79b34704e89",
+    "bytes": 796423,
+    "thumbnail": "92.webp",
+    "thumbnailBytes": 25594,
+    "width": 600,
+    "height": 900
+  },
+  "93": {
+    "cover": "093 - Mario Party 6 [GC].png",
+    "version": "820c56b14a",
+    "hash": "820c56b14ab1",
+    "bytes": 2721917,
+    "thumbnail": "93.webp",
+    "thumbnailBytes": 32730,
+    "width": 600,
+    "height": 900
+  },
+  "94": {
+    "cover": "094 - Mario Party 7 [GC].png",
+    "version": "8e8dd43de7",
+    "hash": "8e8dd43de75a",
+    "bytes": 925144,
+    "thumbnail": "94.webp",
+    "thumbnailBytes": 30530,
+    "width": 600,
+    "height": 900
+  },
+  "95": {
+    "cover": "095 - Mario Party Superstars [NS].png",
+    "version": "9a0e06ba0c",
+    "hash": "9a0e06ba0c8c",
+    "bytes": 983255,
+    "thumbnail": "95.webp",
+    "thumbnailBytes": 33552,
+    "width": 600,
+    "height": 900
+  },
+  "96": {
+    "cover": "096 - Mario Power Tennis [GC].png",
+    "version": "67545d4d4a",
+    "hash": "67545d4d4a8d",
+    "bytes": 770619,
+    "thumbnail": "96.webp",
+    "thumbnailBytes": 23972,
+    "width": 600,
+    "height": 900
+  },
+  "97": {
+    "cover": "097 - Mario Power Tennis [WII].png",
+    "version": "67545d4d4a",
+    "hash": "67545d4d4a8d",
+    "bytes": 770619,
+    "thumbnail": "97.webp",
+    "thumbnailBytes": 23972,
+    "width": 600,
+    "height": 900
+  },
+  "98": {
+    "cover": "098 - Mario Sports Mix [WII].png",
+    "version": "6872be613f",
+    "hash": "6872be613f67",
+    "bytes": 449504,
+    "thumbnail": "98.webp",
+    "thumbnailBytes": 19238,
+    "width": 600,
+    "height": 900
+  },
+  "99": {
+    "cover": "099 - Mario Strikers [NS].png",
+    "version": "e6874c72db",
+    "hash": "e6874c72db6f",
+    "bytes": 1018189,
+    "thumbnail": "99.webp",
+    "thumbnailBytes": 35006,
+    "width": 600,
+    "height": 900
+  },
+  "100": {
+    "cover": "100 - Mario Strikers Charged [WII].png",
+    "version": "212b9974aa",
+    "hash": "212b9974aac9",
+    "bytes": 1064991,
+    "thumbnail": "100.webp",
+    "thumbnailBytes": 37534,
+    "width": 600,
+    "height": 900
+  },
+  "101": {
+    "cover": "101 - Mario Super Sluggers [WII].png",
+    "version": "c47c08957c",
+    "hash": "c47c08957c30",
+    "bytes": 1000706,
+    "thumbnail": "101.webp",
+    "thumbnailBytes": 26972,
+    "width": 600,
+    "height": 900
+  },
+  "102": {
+    "cover": "102 - Mario Superstar Baseball [GC].png",
+    "version": "664663f3bf",
+    "hash": "664663f3bf71",
+    "bytes": 795190,
+    "thumbnail": "102.webp",
+    "thumbnailBytes": 23384,
+    "width": 600,
+    "height": 900
+  },
+  "103": {
+    "cover": "103 - Mario Tennis Fever [NS2].png",
+    "version": "042868c090",
+    "hash": "042868c09083",
+    "bytes": 79486,
+    "thumbnail": "103.webp",
+    "thumbnailBytes": 29238,
+    "width": 468,
+    "height": 654
+  },
+  "104": {
+    "cover": "104 - Mario vs. Donkey Kong [NS].png",
+    "version": "da35404519",
+    "hash": "da35404519dc",
+    "bytes": 22057,
+    "thumbnail": "104.webp",
+    "thumbnailBytes": 25056,
+    "width": 183,
+    "height": 275
+  },
+  "105": {
+    "cover": "105 - Mark of the Ninja Remastered [NS].png",
+    "version": "c115bd8241",
+    "hash": "c115bd824143",
+    "bytes": 878517,
+    "thumbnail": "105.webp",
+    "thumbnailBytes": 16908,
+    "width": 600,
+    "height": 900
+  },
+  "106": {
+    "cover": "106 - Melatonin [NS].png",
+    "version": "e5c394c910",
+    "hash": "e5c394c9105a",
+    "bytes": 359940,
+    "thumbnail": "106.webp",
+    "thumbnailBytes": 10650,
+    "width": 600,
+    "height": 900
+  },
+  "107": {
+    "cover": "107 - Memories in Orbit [NS].png",
+    "version": "929a25ea8f",
+    "hash": "929a25ea8fde",
+    "bytes": 803643,
+    "thumbnail": "107.webp",
+    "thumbnailBytes": 18194,
+    "width": 600,
+    "height": 900
+  },
+  "108": {
+    "cover": "108 - Metroid Dread [NS].png",
+    "version": "8aa54a29cc",
+    "hash": "8aa54a29cccc",
+    "bytes": 41734,
+    "thumbnail": "108.webp",
+    "thumbnailBytes": 17304,
+    "width": 452,
+    "height": 678
+  },
+  "109": {
+    "cover": "109 - Metroid Prime [GC].png",
+    "version": "ab0831986e",
+    "hash": "ab0831986e26",
+    "bytes": 816336,
+    "thumbnail": "109.webp",
+    "thumbnailBytes": 17372,
+    "width": 600,
+    "height": 900
+  },
+  "110": {
+    "cover": "110 - Metroid Prime 2 Echoes [GC].png",
+    "version": "6ab08f7afa",
+    "hash": "6ab08f7afae7",
+    "bytes": 42258,
+    "thumbnail": "110.webp",
+    "thumbnailBytes": 23432,
+    "width": 355,
+    "height": 500
+  },
+  "111": {
+    "cover": "111 - Metroid Prime 3 Corruption [WII].png",
+    "version": "32c250df8e",
+    "hash": "32c250df8ee5",
+    "bytes": 1084864,
+    "thumbnail": "111.webp",
+    "thumbnailBytes": 21184,
+    "width": 600,
+    "height": 900
+  },
+  "112": {
+    "cover": "112 - Metroid Prime 4 Beyond - Switch 2 Edition [NS2].png",
+    "version": "7988dc17be",
+    "hash": "7988dc17be62",
+    "bytes": 677710,
+    "thumbnail": "112.webp",
+    "thumbnailBytes": 18508,
+    "width": 600,
+    "height": 900
+  },
+  "113": {
+    "cover": "113 - Metroid Prime Remastered [NS].png",
+    "version": "6fa8fcfe13",
+    "hash": "6fa8fcfe13f1",
+    "bytes": 742734,
+    "thumbnail": "113.webp",
+    "thumbnailBytes": 14338,
+    "width": 600,
+    "height": 900
+  },
+  "114": {
+    "cover": "114 - Monument Valley 1 [NS].png",
+    "version": "624d2681bd",
+    "hash": "624d2681bdef",
+    "bytes": 180866,
+    "thumbnail": "114.webp",
+    "thumbnailBytes": 7548,
+    "width": 600,
+    "height": 900
+  },
+  "115": {
+    "cover": "115 - Monument Valley 2 [NS].png",
+    "version": "82e1864319",
+    "hash": "82e186431949",
+    "bytes": 203753,
+    "thumbnail": "115.webp",
+    "thumbnailBytes": 8254,
+    "width": 600,
+    "height": 900
+  },
+  "116": {
+    "cover": "116 - Monument Valley 3 [NS].png",
+    "version": "5ae5019f8f",
+    "hash": "5ae5019f8fe7",
+    "bytes": 229611,
+    "thumbnail": "116.webp",
+    "thumbnailBytes": 7676,
+    "width": 600,
+    "height": 900
+  },
+  "117": {
+    "cover": "117 - Mouse P.I. For Hire [NS2].png",
+    "version": "0f58d809d3",
+    "hash": "0f58d809d380",
+    "bytes": 369010,
+    "thumbnail": "117.webp",
+    "thumbnailBytes": 12872,
+    "width": 600,
+    "height": 900
+  },
+  "118": {
+    "cover": "118 - Natsu-Mon 20th Century Summer Kid [NS].png",
+    "version": "b64789eb9f",
+    "hash": "b64789eb9f4a",
+    "bytes": 483238,
+    "thumbnail": "118.webp",
+    "thumbnailBytes": 17360,
+    "width": 600,
+    "height": 900
+  },
+  "119": {
+    "cover": "119 - NBA Street V3 [GC].png",
+    "version": "0a23fe662c",
+    "hash": "0a23fe662ce4",
+    "bytes": 55814,
+    "thumbnail": "119.webp",
+    "thumbnailBytes": 28464,
+    "width": 374,
+    "height": 534
+  },
+  "120": {
+    "cover": "120 - Neva [NS].jpg",
+    "version": "4f485a53fd",
+    "hash": "4f485a53fdc1",
+    "bytes": 87635,
+    "thumbnail": "120.webp",
+    "thumbnailBytes": 11180,
+    "width": 600,
+    "height": 900
+  },
+  "121": {
+    "cover": "121 - New Pokemon Snap [NS].png",
+    "version": "30594dad8b",
+    "hash": "30594dad8ba8",
+    "bytes": 982406,
+    "thumbnail": "121.webp",
+    "thumbnailBytes": 30460,
+    "width": 600,
+    "height": 900
+  },
+  "122": {
+    "cover": "122 - NieR Automata [NS].png",
+    "version": "d1957139df",
+    "hash": "d1957139dfdf",
+    "bytes": 815210,
+    "thumbnail": "122.webp",
+    "thumbnailBytes": 20204,
+    "width": 600,
+    "height": 900
+  },
+  "123": {
+    "cover": "123 - Nightmare The Lunatic [NS].jpg",
+    "version": "afa735fa95",
+    "hash": "afa735fa9500",
+    "bytes": 85374,
+    "thumbnail": "123.webp",
+    "thumbnailBytes": 17086,
+    "width": 600,
+    "height": 900
+  },
+  "124": {
+    "cover": "124 - Nine Sols [NS].png",
+    "version": "614979a5d3",
+    "hash": "614979a5d335",
+    "bytes": 583724,
+    "thumbnail": "124.webp",
+    "thumbnailBytes": 16392,
+    "width": 600,
+    "height": 900
+  },
+  "125": {
+    "cover": "125 - Ninja Gaiden Master Collection [NS].png",
+    "version": "84dc4dd073",
+    "hash": "84dc4dd0736a",
+    "bytes": 711045,
+    "thumbnail": "125.webp",
+    "thumbnailBytes": 16012,
+    "width": 600,
+    "height": 900
+  },
+  "126": {
+    "cover": "126 - Nintendo World Championships NES Edition [NS].jpg",
+    "version": "40b7e5c586",
+    "hash": "40b7e5c586e9",
+    "bytes": 523797,
+    "thumbnail": "126.webp",
+    "thumbnailBytes": 29968,
+    "width": 600,
+    "height": 900
+  },
+  "127": {
+    "cover": "127 - Okami [NS].png",
+    "version": "9895683354",
+    "hash": "989568335433",
+    "bytes": 40030,
+    "thumbnail": "127.webp",
+    "thumbnailBytes": 31964,
+    "width": 300,
+    "height": 450
+  },
+  "128": {
+    "cover": "128 - Ori and Will of Wisps [NS].png",
+    "version": "41adc1e474",
+    "hash": "41adc1e47405",
+    "bytes": 832119,
+    "thumbnail": "128.webp",
+    "thumbnailBytes": 17972,
+    "width": 600,
+    "height": 900
+  },
+  "129": {
+    "cover": "129 - Ori Blind Forest Definitive Edition [NS].jpg",
+    "version": "01020e517a",
+    "hash": "01020e517a10",
+    "bytes": 220641,
+    "thumbnail": "129.webp",
+    "thumbnailBytes": 15896,
+    "width": 600,
+    "height": 900
+  },
+  "130": {
+    "cover": "130 - Overcooked 2 [NS].png",
+    "version": "3b5790d65b",
+    "hash": "3b5790d65b6a",
+    "bytes": 735452,
+    "thumbnail": "130.webp",
+    "thumbnailBytes": 22256,
+    "width": 600,
+    "height": 900
+  },
+  "131": {
+    "cover": "131 - Overcooked Special Edition [NS].png",
+    "version": "4213f86a81",
+    "hash": "4213f86a8129",
+    "bytes": 654008,
+    "thumbnail": "131.webp",
+    "thumbnailBytes": 19008,
+    "width": 600,
+    "height": 900
+  },
+  "132": {
+    "cover": "132 - Paper Mario Colour Splash [WiiU].png",
+    "version": "b857762536",
+    "hash": "b857762536ea",
+    "bytes": 828934,
+    "thumbnail": "132.webp",
+    "thumbnailBytes": 26522,
+    "width": 600,
+    "height": 900
+  },
+  "133": {
+    "cover": "133 - Paper Mario The Origami King [NS].png",
+    "version": "7424d6210a",
+    "hash": "7424d6210a03",
+    "bytes": 970449,
+    "thumbnail": "133.webp",
+    "thumbnailBytes": 29938,
+    "width": 600,
+    "height": 900
+  },
+  "134": {
+    "cover": "134 - Paper Mario The Thousand Year Door [NS].png",
+    "version": "e6f6fae8ed",
+    "hash": "e6f6fae8ed0a",
+    "bytes": 714856,
+    "thumbnail": "134.webp",
+    "thumbnailBytes": 26502,
+    "width": 600,
+    "height": 900
+  },
+  "135": {
+    "cover": "135 - Persona 5 Royal [NS].png",
+    "version": "cb1002a6ff",
+    "hash": "cb1002a6ff86",
+    "bytes": 974521,
+    "thumbnail": "135.webp",
+    "thumbnailBytes": 27740,
+    "width": 600,
+    "height": 900
+  },
+  "136": {
+    "cover": "136 - Pikmin 1 [NS].png",
+    "version": "034df4b83a",
+    "hash": "034df4b83a68",
+    "bytes": 1016764,
+    "thumbnail": "136.webp",
+    "thumbnailBytes": 9402,
+    "width": 600,
+    "height": 900
+  },
+  "137": {
+    "cover": "137 - Pikmin 1 [GC].png",
+    "version": "034df4b83a",
+    "hash": "034df4b83a68",
+    "bytes": 1016764,
+    "thumbnail": "137.webp",
+    "thumbnailBytes": 9402,
+    "width": 600,
+    "height": 900
+  },
+  "138": {
+    "cover": "138 - Pikmin 2 [NS].png",
+    "version": "153f7e3648",
+    "hash": "153f7e364843",
+    "bytes": 956305,
+    "thumbnail": "138.webp",
+    "thumbnailBytes": 20184,
+    "width": 600,
+    "height": 900
+  },
+  "139": {
+    "cover": "139 - Pikmin 2 [GC].png",
+    "version": "153f7e3648",
+    "hash": "153f7e364843",
+    "bytes": 956305,
+    "thumbnail": "139.webp",
+    "thumbnailBytes": 20184,
+    "width": 600,
+    "height": 900
+  },
+  "140": {
+    "cover": "140 - Pikmin 3 [NS].png",
+    "version": "8df9f18ee8",
+    "hash": "8df9f18ee83b",
+    "bytes": 1017059,
+    "thumbnail": "140.webp",
+    "thumbnailBytes": 27228,
+    "width": 600,
+    "height": 900
+  },
+  "141": {
+    "cover": "141 - Pikmin 4 [NS].png",
+    "version": "8b9107d62f",
+    "hash": "8b9107d62fae",
+    "bytes": 868295,
+    "thumbnail": "141.webp",
+    "thumbnailBytes": 21586,
+    "width": 600,
+    "height": 900
+  },
+  "142": {
+    "cover": "142 - Planet of Lana [NS].png",
+    "version": "2972c0a425",
+    "hash": "2972c0a4257d",
+    "bytes": 483780,
+    "thumbnail": "142.webp",
+    "thumbnailBytes": 10164,
+    "width": 600,
+    "height": 900
+  },
+  "143": {
+    "cover": "143 - Pokemon Blue [GB].png",
+    "version": "12272c2896",
+    "hash": "12272c2896d6",
+    "bytes": 681143,
+    "thumbnail": "143.webp",
+    "thumbnailBytes": 21804,
+    "width": 600,
+    "height": 900
+  },
+  "144": {
+    "cover": "144 - Pokemon Gold [GB].png",
+    "version": "f0abe802d8",
+    "hash": "f0abe802d8d7",
+    "bytes": 610302,
+    "thumbnail": "144.webp",
+    "thumbnailBytes": 23500,
+    "width": 600,
+    "height": 900
+  },
+  "145": {
+    "cover": "145 - Pokemon Green [GB].png",
+    "version": "246d5d60b0",
+    "hash": "246d5d60b0a9",
+    "bytes": 591439,
+    "thumbnail": "145.webp",
+    "thumbnailBytes": 22364,
+    "width": 600,
+    "height": 900
+  },
+  "146": {
+    "cover": "146 - Pokemon Legends Arceus [NS].png",
+    "version": "bd56d16ac8",
+    "hash": "bd56d16ac8a6",
+    "bytes": 724449,
+    "thumbnail": "146.webp",
+    "thumbnailBytes": 21116,
+    "width": 600,
+    "height": 900
+  },
+  "147": {
+    "cover": "147 - Pokemon Let's go Evee [NS].png",
+    "version": "af789dd40e",
+    "hash": "af789dd40e14",
+    "bytes": 628775,
+    "thumbnail": "147.webp",
+    "thumbnailBytes": 17852,
+    "width": 600,
+    "height": 900
+  },
+  "148": {
+    "cover": "148 - Pokemon Let's go Pikachu [NS].png",
+    "version": "316529e9fe",
+    "hash": "316529e9fe2b",
+    "bytes": 654085,
+    "thumbnail": "148.webp",
+    "thumbnailBytes": 17316,
+    "width": 600,
+    "height": 900
+  },
+  "149": {
+    "cover": "149 - Pokemon Shield [NS].png",
+    "version": "3a2a446d24",
+    "hash": "3a2a446d24c2",
+    "bytes": 474248,
+    "thumbnail": "149.webp",
+    "thumbnailBytes": 19726,
+    "width": 600,
+    "height": 900
+  },
+  "150": {
+    "cover": "150 - Pokemon Shining Pearl [NS].png",
+    "version": "7d76b9db5d",
+    "hash": "7d76b9db5d4e",
+    "bytes": 714839,
+    "thumbnail": "150.webp",
+    "thumbnailBytes": 19046,
+    "width": 600,
+    "height": 900
+  },
+  "151": {
+    "cover": "151 - Pokemon Silver [GB].png",
+    "version": "751ede56b5",
+    "hash": "751ede56b520",
+    "bytes": 582989,
+    "thumbnail": "151.webp",
+    "thumbnailBytes": 18998,
+    "width": 600,
+    "height": 900
+  },
+  "152": {
+    "cover": "152 - Pokemon Yellow [GB].png",
+    "version": "f0cfc6ee67",
+    "hash": "f0cfc6ee672c",
+    "bytes": 609103,
+    "thumbnail": "152.webp",
+    "thumbnailBytes": 18666,
+    "width": 600,
+    "height": 900
+  },
+  "153": {
+    "cover": "153 - Pokenon Red [GB].png",
+    "version": "3cd41f5900",
+    "hash": "3cd41f590010",
+    "bytes": 641366,
+    "thumbnail": "153.webp",
+    "thumbnailBytes": 20636,
+    "width": 600,
+    "height": 900
+  },
+  "154": {
+    "cover": "154 - Prince of Persia The Lost Crown [NS].png",
+    "version": "d3fa65e117",
+    "hash": "d3fa65e11787",
+    "bytes": 63488,
+    "thumbnail": "154.webp",
+    "thumbnailBytes": 19980,
+    "width": 452,
+    "height": 678
+  },
+  "155": {
+    "cover": "155 - Princess Peach Showtime [NS].jpg",
+    "version": "1f0381537a",
+    "hash": "1f0381537afa",
+    "bytes": 569250,
+    "thumbnail": "155.webp",
+    "thumbnailBytes": 27560,
+    "width": 600,
+    "height": 900
+  },
+  "156": {
+    "cover": "156 - Rain World [NS].png",
+    "version": "5336b47dbd",
+    "hash": "5336b47dbd14",
+    "bytes": 8223,
+    "thumbnail": "156.webp",
+    "thumbnailBytes": 10864,
+    "width": 183,
+    "height": 275
+  },
+  "157": {
+    "cover": "157 - Raji An Encient Epic - Enhanced Edition [NS].png",
+    "version": "4c1d51e3d0",
+    "hash": "4c1d51e3d0ec",
+    "bytes": 21525,
+    "thumbnail": "157.webp",
+    "thumbnailBytes": 12460,
+    "width": 300,
+    "height": 450
+  },
+  "158": {
+    "cover": "158 - Rayman Legends [NS].png",
+    "version": "7c9739345b",
+    "hash": "7c9739345b93",
+    "bytes": 783023,
+    "thumbnail": "158.webp",
+    "thumbnailBytes": 21048,
+    "width": 600,
+    "height": 900
+  },
+  "159": {
+    "cover": "159 - Recolit.jpg",
+    "version": "510d81ed21",
+    "hash": "510d81ed2161",
+    "bytes": 36604,
+    "thumbnail": "159.webp",
+    "thumbnailBytes": 13656,
+    "width": 350,
+    "height": 571
+  },
+  "160": {
+    "cover": "160 - Rockman 11 [NS].png",
+    "version": "81013438ab",
+    "hash": "81013438abd6",
+    "bytes": 67874,
+    "thumbnail": "160.webp",
+    "thumbnailBytes": 20950,
+    "width": 488,
+    "height": 629
+  },
+  "161": {
+    "cover": "161 - Rockman X Anniversary collection 1+2 [NS].png",
+    "version": "07286c733c",
+    "hash": "07286c733cbf",
+    "bytes": 49930,
+    "thumbnail": "161.webp",
+    "thumbnailBytes": 22130,
+    "width": 400,
+    "height": 463
+  },
+  "162": {
+    "cover": "162 - RollerCoaster Tycoon Classic [NS].jpg",
+    "version": "8acebf7f11",
+    "hash": "8acebf7f115d",
+    "bytes": 527480,
+    "thumbnail": "162.webp",
+    "thumbnailBytes": 29548,
+    "width": 600,
+    "height": 900
+  },
+  "163": {
+    "cover": "163 - Sakuna Of Rice and Ruin [NS].png",
+    "version": "1cfb2b7cc1",
+    "hash": "1cfb2b7cc151",
+    "bytes": 33840,
+    "thumbnail": "163.webp",
+    "thumbnailBytes": 26024,
+    "width": 300,
+    "height": 450
+  },
+  "164": {
+    "cover": "164 - Sanabi [NS].png",
+    "version": "933a7b9dea",
+    "hash": "933a7b9dea2f",
+    "bytes": 38622,
+    "thumbnail": "164.webp",
+    "thumbnailBytes": 27636,
+    "width": 300,
+    "height": 450
+  },
+  "165": {
+    "cover": "165 - SD Shin Kamen Rider Rumble [NS].png",
+    "version": "03a51c95d1",
+    "hash": "03a51c95d1ab",
+    "bytes": 33643,
+    "thumbnail": "165.webp",
+    "thumbnailBytes": 9844,
+    "width": 434,
+    "height": 706
+  },
+  "166": {
+    "cover": "166 - Shady Part of Me [NS].png",
+    "version": "c20720824f",
+    "hash": "c20720824f11",
+    "bytes": 273603,
+    "thumbnail": "166.webp",
+    "thumbnailBytes": 8860,
+    "width": 600,
+    "height": 900
+  },
+  "167": {
+    "cover": "167 - Shantae and the Seven Sirens [NS].png",
+    "version": "fcc4902dd9",
+    "hash": "fcc4902dd9db",
+    "bytes": 927524,
+    "thumbnail": "167.webp",
+    "thumbnailBytes": 29590,
+    "width": 600,
+    "height": 900
+  },
+  "168": {
+    "cover": "168 - Shantae Half-Genie Hero - Ultimate Edition [NS].png",
+    "version": "4f53400a3a",
+    "hash": "4f53400a3a72",
+    "bytes": 801761,
+    "thumbnail": "168.webp",
+    "thumbnailBytes": 25212,
+    "width": 600,
+    "height": 900
+  },
+  "169": {
+    "cover": "169 - Shantae Risky's Revenge [NS].png",
+    "version": "bc41c424c4",
+    "hash": "bc41c424c465",
+    "bytes": 624774,
+    "thumbnail": "169.webp",
+    "thumbnailBytes": 20984,
+    "width": 600,
+    "height": 900
+  },
+  "170": {
+    "cover": "170 - Shin-Chan Arashi wo Yobu Enji [SNES].png",
+    "version": "913edc22ed",
+    "hash": "913edc22ed6b",
+    "bytes": 76963,
+    "thumbnail": "170.webp",
+    "thumbnailBytes": 27008,
+    "width": 330,
+    "height": 606
+  },
+  "171": {
+    "cover": "171 - Shin-chan Me and the Professor on Summer Vacation [NS].png",
+    "version": "4ae4f67035",
+    "hash": "4ae4f6703587",
+    "bytes": 30678,
+    "thumbnail": "171.webp",
+    "thumbnailBytes": 22736,
+    "width": 300,
+    "height": 450
+  },
+  "172": {
+    "cover": "172 - Shin-chan Ora to Wanpaku Gokko Dazo [GB].png",
+    "version": "2285a1ce05",
+    "hash": "2285a1ce05e1",
+    "bytes": 378899,
+    "thumbnail": "172.webp",
+    "thumbnailBytes": 16898,
+    "width": 600,
+    "height": 900
+  },
+  "173": {
+    "cover": "173 - Shin-chan Shiro of Coal Town [NS].png",
+    "version": "3ac764ecfa",
+    "hash": "3ac764ecfae4",
+    "bytes": 975395,
+    "thumbnail": "173.webp",
+    "thumbnailBytes": 28560,
+    "width": 600,
+    "height": 900
+  },
+  "174": {
+    "cover": "174 - Shinobi Art of Vengeance [NS].png",
+    "version": "54120e9713",
+    "hash": "54120e971351",
+    "bytes": 920414,
+    "thumbnail": "174.webp",
+    "thumbnailBytes": 26900,
+    "width": 600,
+    "height": 900
+  },
+  "175": {
+    "cover": "175 - Silt [NS].png",
+    "version": "8bd4ef2ad6",
+    "hash": "8bd4ef2ad606",
+    "bytes": 5077,
+    "thumbnail": "175.webp",
+    "thumbnailBytes": 6150,
+    "width": 183,
+    "height": 275
+  },
+  "176": {
+    "cover": "176 - Solateria [NS].png",
+    "version": "6980fc4c7f",
+    "hash": "6980fc4c7fdb",
+    "bytes": 35113,
+    "thumbnail": "176.webp",
+    "thumbnailBytes": 12950,
+    "width": 554,
+    "height": 554
+  },
+  "177": {
+    "cover": "177 - Soul Calibur 2 [GC].png",
+    "version": "f5f691d5bb",
+    "hash": "f5f691d5bb69",
+    "bytes": 15848,
+    "thumbnail": "177.webp",
+    "thumbnailBytes": 14202,
+    "width": 250,
+    "height": 375
+  },
+  "178": {
+    "cover": "178 - Spiritfarer [NS].png",
+    "version": "6565f25ffc",
+    "hash": "6565f25ffcef",
+    "bytes": 563724,
+    "thumbnail": "178.webp",
+    "thumbnailBytes": 10504,
+    "width": 600,
+    "height": 900
+  },
+  "179": {
+    "cover": "179 - SSX On Tour.jpg",
+    "version": "4db710add5",
+    "hash": "4db710add56f",
+    "bytes": 54847,
+    "thumbnail": "179.webp",
+    "thumbnailBytes": 24082,
+    "width": 466,
+    "height": 659
+  },
+  "180": {
+    "cover": "180 - Star Fox Adventures [GC].png",
+    "version": "2e8ea0e6d3",
+    "hash": "2e8ea0e6d3ba",
+    "bytes": 1051038,
+    "thumbnail": "180.webp",
+    "thumbnailBytes": 28252,
+    "width": 600,
+    "height": 900
+  },
+  "181": {
+    "cover": "181 - Stardew Valley [NS].png",
+    "version": "08ea33fd03",
+    "hash": "08ea33fd037e",
+    "bytes": 15888,
+    "thumbnail": "181.webp",
+    "thumbnailBytes": 17866,
+    "width": 183,
+    "height": 275
+  },
+  "182": {
+    "cover": "182 - Super Mario 3D World + Browser's Fury [NS].png",
+    "version": "bd684c7faa",
+    "hash": "bd684c7faaba",
+    "bytes": 828696,
+    "thumbnail": "182.webp",
+    "thumbnailBytes": 26604,
+    "width": 600,
+    "height": 900
+  },
+  "183": {
+    "cover": "183 - Super Mario 64 [NS].png",
+    "version": "9c169568c2",
+    "hash": "9c169568c243",
+    "bytes": 401525,
+    "thumbnail": "183.webp",
+    "thumbnailBytes": 14784,
+    "width": 600,
+    "height": 900
+  },
+  "184": {
+    "cover": "184 - Super Mario All-Stars [SNES].png",
+    "version": "1ca5280264",
+    "hash": "1ca52802641d",
+    "bytes": 375618,
+    "thumbnail": "184.webp",
+    "thumbnailBytes": 16792,
+    "width": 600,
+    "height": 900
+  },
+  "185": {
+    "cover": "185 - Super Mario Bros Wonder [NS].png",
+    "version": "cd6c9ec060",
+    "hash": "cd6c9ec0604a",
+    "bytes": 735426,
+    "thumbnail": "185.webp",
+    "thumbnailBytes": 24488,
+    "width": 600,
+    "height": 900
+  },
+  "186": {
+    "cover": "186 - Super Mario Bros Wonder - Meetup in Bellabel Park [NS2].png",
+    "version": "cd6c9ec060",
+    "hash": "cd6c9ec0604a",
+    "bytes": 735426,
+    "thumbnail": "186.webp",
+    "thumbnailBytes": 24488,
+    "width": 600,
+    "height": 900
+  },
+  "187": {
+    "cover": "187 - Super Mario Bros.U Deluxe [NS].jpg",
+    "version": "1a78b801b6",
+    "hash": "1a78b801b676",
+    "bytes": 178654,
+    "thumbnail": "187.webp",
+    "thumbnailBytes": 25256,
+    "width": 600,
+    "height": 900
+  },
+  "188": {
+    "cover": "188 - Super Mario Galaxy [NS].png",
+    "version": "c2e41bc5ea",
+    "hash": "c2e41bc5ea11",
+    "bytes": 1148740,
+    "thumbnail": "188.webp",
+    "thumbnailBytes": 22954,
+    "width": 600,
+    "height": 900
+  },
+  "189": {
+    "cover": "189 - Super Mario Galaxy 2 [Wii].png",
+    "version": "c9da693641",
+    "hash": "c9da693641e0",
+    "bytes": 876636,
+    "thumbnail": "189.webp",
+    "thumbnailBytes": 23814,
+    "width": 600,
+    "height": 900
+  },
+  "190": {
+    "cover": "190 - Super Mario Galaxy 2 [NS].png",
+    "version": "c9da693641",
+    "hash": "c9da693641e0",
+    "bytes": 876636,
+    "thumbnail": "190.webp",
+    "thumbnailBytes": 23814,
+    "width": 600,
+    "height": 900
+  },
+  "191": {
+    "cover": "191 - Super Mario Kart [SNES].jpg",
+    "version": "e3b56f03a6",
+    "hash": "e3b56f03a63c",
+    "bytes": 553920,
+    "thumbnail": "191.webp",
+    "thumbnailBytes": 26912,
+    "width": 600,
+    "height": 900
+  },
+  "192": {
+    "cover": "192 - Super Mario Maker 2 [NS].png",
+    "version": "4e7dbdf21a",
+    "hash": "4e7dbdf21acf",
+    "bytes": 531240,
+    "thumbnail": "192.webp",
+    "thumbnailBytes": 20568,
+    "width": 600,
+    "height": 900
+  },
+  "193": {
+    "cover": "193 - Super Mario Odyssey [NS].png",
+    "version": "7acf5026ec",
+    "hash": "7acf5026ecf3",
+    "bytes": 935953,
+    "thumbnail": "193.webp",
+    "thumbnailBytes": 29668,
+    "width": 600,
+    "height": 900
+  },
+  "194": {
+    "cover": "194 - Super Mario Party Jamboree [NS].png",
+    "version": "dc3eac4962",
+    "hash": "dc3eac49622d",
+    "bytes": 857806,
+    "thumbnail": "194.webp",
+    "thumbnailBytes": 30922,
+    "width": 600,
+    "height": 900
+  },
+  "195": {
+    "cover": "195 - Super Mario RPG [NS].png",
+    "version": "b8d9a11a77",
+    "hash": "b8d9a11a774c",
+    "bytes": 538887,
+    "thumbnail": "195.webp",
+    "thumbnailBytes": 16228,
+    "width": 600,
+    "height": 900
+  },
+  "196": {
+    "cover": "196 - Super Mario Strikers [GC].jpg",
+    "version": "8b1a17b992",
+    "hash": "8b1a17b992d7",
+    "bytes": 894440,
+    "thumbnail": "196.webp",
+    "thumbnailBytes": 39508,
+    "width": 600,
+    "height": 900
+  },
+  "197": {
+    "cover": "197 - Super Mario Sunshine [NS].png",
+    "version": "738333a5eb",
+    "hash": "738333a5ebd7",
+    "bytes": 785287,
+    "thumbnail": "197.webp",
+    "thumbnailBytes": 31664,
+    "width": 600,
+    "height": 900
+  },
+  "198": {
+    "cover": "198 - Super Mario Sunshine [GC].png",
+    "version": "738333a5eb",
+    "hash": "738333a5ebd7",
+    "bytes": 785287,
+    "thumbnail": "198.webp",
+    "thumbnailBytes": 31664,
+    "width": 600,
+    "height": 900
+  },
+  "199": {
+    "cover": "199 - Super Mario World [SNES].png",
+    "version": "e9349ed8ba",
+    "hash": "e9349ed8ba12",
+    "bytes": 323744,
+    "thumbnail": "199.webp",
+    "thumbnailBytes": 13882,
+    "width": 600,
+    "height": 900
+  },
+  "200": {
+    "cover": "200 - Super Metroid [SNES].jpg",
+    "version": "05de64d973",
+    "hash": "05de64d9735e",
+    "bytes": 628721,
+    "thumbnail": "200.webp",
+    "thumbnailBytes": 19228,
+    "width": 600,
+    "height": 900
+  },
+  "201": {
+    "cover": "201 - Super Paper Mario [Wii].png",
+    "version": "abe835726b",
+    "hash": "abe835726b5e",
+    "bytes": 692960,
+    "thumbnail": "201.webp",
+    "thumbnailBytes": 25216,
+    "width": 600,
+    "height": 900
+  },
+  "202": {
+    "cover": "202 - Super Smash Bros Brawl [WII].png",
+    "version": "84dd54dda9",
+    "hash": "84dd54dda9b7",
+    "bytes": 28136,
+    "thumbnail": "202.webp",
+    "thumbnailBytes": 27874,
+    "width": 268,
+    "height": 371
+  },
+  "203": {
+    "cover": "203 - Super Smash Bros Melee [GC].png",
+    "version": "920b70d25e",
+    "hash": "920b70d25e41",
+    "bytes": 753105,
+    "thumbnail": "203.webp",
+    "thumbnailBytes": 20002,
+    "width": 600,
+    "height": 900
+  },
+  "204": {
+    "cover": "204 - Super Smash Bros Ultimate [NS].png",
+    "version": "f22a0ba82d",
+    "hash": "f22a0ba82dfb",
+    "bytes": 1010315,
+    "thumbnail": "204.webp",
+    "thumbnailBytes": 32718,
+    "width": 600,
+    "height": 900
+  },
+  "205": {
+    "cover": "205 - Tales of the Neon Sea [NS].jpg",
+    "version": "3f4a86ba01",
+    "hash": "3f4a86ba0137",
+    "bytes": 412307,
+    "thumbnail": "205.webp",
+    "thumbnailBytes": 18676,
+    "width": 600,
+    "height": 900
+  },
+  "206": {
+    "cover": "206 - Thank Goodness You're Here [NS].png",
+    "version": "f0a6455f7d",
+    "hash": "f0a6455f7d33",
+    "bytes": 64703,
+    "thumbnail": "206.webp",
+    "thumbnailBytes": 4494,
+    "width": 600,
+    "height": 900
+  },
+  "207": {
+    "cover": "207 - The Cub [NS].png",
+    "version": "e1858b7aa1",
+    "hash": "e1858b7aa1a8",
+    "bytes": 13938,
+    "thumbnail": "207.webp",
+    "thumbnailBytes": 9172,
+    "width": 300,
+    "height": 450
+  },
+  "208": {
+    "cover": "208 - The Hong Kong Massacre [NS].jpg",
+    "version": "65d73c751d",
+    "hash": "65d73c751d7f",
+    "bytes": 74247,
+    "thumbnail": "208.webp",
+    "thumbnailBytes": 8612,
+    "width": 600,
+    "height": 900
+  },
+  "209": {
+    "cover": "209 - The Legend of Zelda Breath of the Wild Switch 2 Edition [NS2].jpg",
+    "version": "e7de83be59",
+    "hash": "e7de83be59ea",
+    "bytes": 638488,
+    "thumbnail": "209.webp",
+    "thumbnailBytes": 24208,
+    "width": 600,
+    "height": 900
+  },
+  "210": {
+    "cover": "210 - The Legend of Zelda Echoes of Wisdom [NS].png",
+    "version": "ce52ff98d4",
+    "hash": "ce52ff98d443",
+    "bytes": 753284,
+    "thumbnail": "210.webp",
+    "thumbnailBytes": 21530,
+    "width": 600,
+    "height": 900
+  },
+  "211": {
+    "cover": "211 - The Legend of Zelda Link's Awakening [NS].png",
+    "version": "2745efbc79",
+    "hash": "2745efbc7933",
+    "bytes": 83866,
+    "thumbnail": "211.webp",
+    "thumbnailBytes": 25044,
+    "width": 480,
+    "height": 640
+  },
+  "212": {
+    "cover": "212 - The Legend of Zelda Tears of the Kingdom Switch 2 Edition [NS2].png",
+    "version": "9265214120",
+    "hash": "926521412097",
+    "bytes": 10130,
+    "thumbnail": "212.webp",
+    "thumbnailBytes": 15496,
+    "width": 190,
+    "height": 265
+  },
+  "213": {
+    "cover": "213 - The Legend of Zelda The Windwaker [GC].png",
+    "version": "1b7339d37e",
+    "hash": "1b7339d37e6a",
+    "bytes": 558580,
+    "thumbnail": "213.webp",
+    "thumbnailBytes": 18042,
+    "width": 600,
+    "height": 900
+  },
+  "214": {
+    "cover": "214 - The Legend of Zelda The Windwaker HD [WiiU].png",
+    "version": "0c8c064b78",
+    "hash": "0c8c064b78db",
+    "bytes": 992355,
+    "thumbnail": "214.webp",
+    "thumbnailBytes": 24272,
+    "width": 600,
+    "height": 900
+  },
+  "215": {
+    "cover": "215 - The Plucky Squire [NS].png",
+    "version": "447098900f",
+    "hash": "447098900f8e",
+    "bytes": 769278,
+    "thumbnail": "215.webp",
+    "thumbnailBytes": 24102,
+    "width": 600,
+    "height": 900
+  },
+  "216": {
+    "cover": "216 - The Rogue Prince of Persia [NS].png",
+    "version": "4950760532",
+    "hash": "495076053286",
+    "bytes": 21977,
+    "thumbnail": "216.webp",
+    "thumbnailBytes": 22226,
+    "width": 250,
+    "height": 334
+  },
+  "217": {
+    "cover": "217 - Trek to Yomi [NS].jpg",
+    "version": "7b3861349b",
+    "hash": "7b3861349bef",
+    "bytes": 23946,
+    "thumbnail": "217.webp",
+    "thumbnailBytes": 9138,
+    "width": 452,
+    "height": 678
+  },
+  "218": {
+    "cover": "218 - Tunic [NS].jpg",
+    "version": "9d1541fd15",
+    "hash": "9d1541fd15e3",
+    "bytes": 189258,
+    "thumbnail": "218.webp",
+    "thumbnailBytes": 14774,
+    "width": 600,
+    "height": 900
+  },
+  "219": {
+    "cover": "219 - UFO 50 [NS].png",
+    "version": "44ab187a96",
+    "hash": "44ab187a9688",
+    "bytes": 35675,
+    "thumbnail": "219.webp",
+    "thumbnailBytes": 25456,
+    "width": 300,
+    "height": 450
+  },
+  "220": {
+    "cover": "220 - Ultros [NS].png",
+    "version": "a5f6b79d03",
+    "hash": "a5f6b79d031f",
+    "bytes": 916947,
+    "thumbnail": "220.webp",
+    "thumbnailBytes": 23858,
+    "width": 600,
+    "height": 900
+  },
+  "221": {
+    "cover": "221 - Unititled Goose Game [NS].png",
+    "version": "233536d2b7",
+    "hash": "233536d2b766",
+    "bytes": 295338,
+    "thumbnail": "221.webp",
+    "thumbnailBytes": 12380,
+    "width": 600,
+    "height": 900
+  },
+  "222": {
+    "cover": "222 - Viewtiful Joe [GC].png",
+    "version": "09006c5e20",
+    "hash": "09006c5e2046",
+    "bytes": 819629,
+    "thumbnail": "222.webp",
+    "thumbnailBytes": 34902,
+    "width": 600,
+    "height": 900
+  },
+  "223": {
+    "cover": "223 - Viewtiful Joe 2 [GC].png",
+    "version": "e44b79b23e",
+    "hash": "e44b79b23ef1",
+    "bytes": 686614,
+    "thumbnail": "223.webp",
+    "thumbnailBytes": 25120,
+    "width": 600,
+    "height": 900
+  },
+  "224": {
+    "cover": "224 - Voidwrought [NS].jpg",
+    "version": "3043fb006a",
+    "hash": "3043fb006a97",
+    "bytes": 374704,
+    "thumbnail": "224.webp",
+    "thumbnailBytes": 18436,
+    "width": 600,
+    "height": 900
+  },
+  "225": {
+    "cover": "225 - Worldless [NS].jpg",
+    "version": "614f37cbcb",
+    "hash": "614f37cbcb4a",
+    "bytes": 286366,
+    "thumbnail": "225.webp",
+    "thumbnailBytes": 8854,
+    "width": 600,
+    "height": 900
+  },
+  "226": {
+    "cover": "226 - Yakuza Kiwami [NS].png",
+    "version": "d314f96dda",
+    "hash": "d314f96ddaa2",
+    "bytes": 178691,
+    "thumbnail": "226.webp",
+    "thumbnailBytes": 11902,
+    "width": 600,
+    "height": 900
+  },
+  "227": {
+    "cover": "227 - Yoku's Island Express [NS].png",
+    "version": "f35b67ecc7",
+    "hash": "f35b67ecc756",
+    "bytes": 811917,
+    "thumbnail": "227.webp",
+    "thumbnailBytes": 18988,
+    "width": 600,
+    "height": 900
+  },
+  "228": {
+    "cover": "228 - Yoshi and the Mysterious Book [NS2].png",
+    "version": "ca5cdbec3b",
+    "hash": "ca5cdbec3b59",
+    "bytes": 52479,
+    "thumbnail": "228.webp",
+    "thumbnailBytes": 21358,
+    "width": 451,
+    "height": 679
+  },
+  "229": {
+    "cover": "229 - Yoshi's Crafted World [NS].png",
+    "version": "5d7a079538",
+    "hash": "5d7a079538a6",
+    "bytes": 762253,
+    "thumbnail": "229.webp",
+    "thumbnailBytes": 19578,
+    "width": 600,
+    "height": 900
+  },
+  "230": {
+    "cover": "230 - Yoshi's Island (Super Mario World 2) [SNES].png",
+    "version": "ab7e8abb76",
+    "hash": "ab7e8abb76c1",
+    "bytes": 499662,
+    "thumbnail": "230.webp",
+    "thumbnailBytes": 23268,
+    "width": 600,
+    "height": 900
+  },
+  "231": {
+    "cover": "231 - Yoshi's Woolly World [WiiU].png",
+    "version": "a3d752e37a",
+    "hash": "a3d752e37a08",
+    "bytes": 901131,
+    "thumbnail": "231.webp",
+    "thumbnailBytes": 24178,
+    "width": 600,
+    "height": 900
+  },
+  "232": {
+    "cover": "232 - Hollow Knight Silksong - Nintendo Switch 2 Edition [NS2].png",
+    "version": "e9e823f75c",
+    "hash": "e9e823f75c91",
+    "bytes": 569477,
+    "thumbnail": "232.webp",
+    "thumbnailBytes": 18498,
+    "width": 600,
+    "height": 900
+  },
+  "233": {
+    "cover": "233 - The Legend of Zelda Ocarina of Time [NS2].jpg",
+    "version": "545dcf2103",
+    "hash": "545dcf210373",
+    "bytes": 248110,
+    "thumbnail": "233.webp",
+    "thumbnailBytes": 23144,
+    "width": 600,
+    "height": 900
+  },
+  "234": {
+    "cover": "234 - Star Fox [NS2].webp",
+    "version": "c12a9e35de",
+    "hash": "c12a9e35de96",
+    "bytes": 145718,
+    "thumbnail": "234.webp",
+    "thumbnailBytes": 19424,
+    "width": 600,
+    "height": 900
+  },
+  "235": {
+    "cover": "235 - inKONBINI One Store. Many Stories [NS].jpg",
+    "version": "348f85d462",
+    "hash": "348f85d46244",
+    "bytes": 171269,
+    "thumbnail": "235.webp",
+    "thumbnailBytes": 16046,
+    "width": 600,
+    "height": 900
+  },
+  "236": {
+    "cover": "236 - OU [NS].png",
+    "version": "ba37136729",
+    "hash": "54cbace01376",
+    "bytes": 339892,
+    "thumbnail": "236.webp",
+    "thumbnailBytes": 26362,
+    "width": 332,
+    "height": 410
+  },
+  "237": {
+    "cover": "237 - Selfloss [NS].webp",
+    "version": "f1bb82761a",
+    "hash": "f1bb82761a5c",
+    "bytes": 72802,
+    "thumbnail": "237.webp",
+    "thumbnailBytes": 9670,
+    "width": 600,
+    "height": 900
+  },
+  "238": {
+    "cover": "238 - Bahamut and the Waqwaq Tree [NS].webp",
+    "version": "7b95accd01",
+    "hash": "bee34ae98d41",
+    "bytes": 70277,
+    "thumbnail": "238.webp",
+    "thumbnailBytes": 11580,
+    "width": 512,
+    "height": 768
+  },
+  "239": {
+    "cover": "239 - Moomintroll Winter's Warmth [NS].webp",
+    "version": "cc17201169",
+    "hash": "cc1720116954",
+    "bytes": 122108,
+    "thumbnail": "239.webp",
+    "thumbnailBytes": 15356,
+    "width": 600,
+    "height": 900
+  },
+  "240": {
+    "cover": "240 - Cloudpunk [NS].webp",
+    "version": "638306b887",
+    "hash": "638306b887a7",
+    "bytes": 196448,
+    "thumbnail": "240.webp",
+    "thumbnailBytes": 22720,
+    "width": 600,
+    "height": 900
+  },
+  "241": {
+    "cover": "241 - The Wild at Heart [NS].webp",
+    "version": "3d11d9c828",
+    "hash": "3d11d9c8284a",
+    "bytes": 189842,
+    "thumbnail": "241.webp",
+    "thumbnailBytes": 23668,
+    "width": 600,
+    "height": 900
+  },
+  "242": {
+    "cover": "242 - Orbitals [NS2].webp",
+    "version": "45e26f30ae",
+    "hash": "45e26f30ae42",
+    "bytes": 183308,
+    "thumbnail": "242.webp",
+    "thumbnailBytes": 22226,
+    "width": 600,
+    "height": 900
+  },
+  "243": {
+    "cover": "243 - Nocturnal [NS].webp",
+    "version": "08dc0f0c54",
+    "hash": "08dc0f0c5452",
+    "bytes": 82938,
+    "thumbnail": "243.webp",
+    "thumbnailBytes": 10528,
+    "width": 600,
+    "height": 900
+  }
+}

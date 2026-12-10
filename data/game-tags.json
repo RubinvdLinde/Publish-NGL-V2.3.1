@@ -1,0 +1,2628 @@
+{
+  "1": {
+    "genres": [
+      "RPG",
+      "Strategy",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Story"
+    ]
+  },
+  "2": {
+    "genres": [
+      "Metroidvania"
+    ],
+    "mechanics": [
+      "Permanent progression",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "3": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy"
+    ]
+  },
+  "4": {
+    "genres": [
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "5": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story"
+    ]
+  },
+  "6": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Boss fights",
+      "Run-based"
+    ]
+  },
+  "7": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "8": {
+    "genres": [
+      "Simulation"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure",
+      "Crafting"
+    ]
+  },
+  "9": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere"
+    ]
+  },
+  "10": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "11": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "12": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "3D platforming"
+    ]
+  },
+  "13": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "14": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Run-based"
+    ]
+  },
+  "15": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "3D platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "16": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "17": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "18": {
+    "genres": [
+      "Simulation",
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "19": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat"
+    ]
+  },
+  "20": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Low pressure"
+    ]
+  },
+  "21": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Run-based",
+      "Crafting"
+    ]
+  },
+  "22": {
+    "genres": [
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "23": {
+    "genres": [
+      "Adventure",
+      "Simulation"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Crafting"
+    ]
+  },
+  "24": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "25": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "26": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "27": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "28": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "29": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "30": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "31": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "32": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "3D platforming"
+    ]
+  },
+  "33": {
+    "genres": [
+      "Rhythm"
+    ],
+    "mechanics": [
+      "Rhythm timing",
+      "Local multiplayer"
+    ]
+  },
+  "34": {
+    "genres": [
+      "Rhythm"
+    ],
+    "mechanics": [
+      "Rhythm timing",
+      "Local multiplayer"
+    ]
+  },
+  "35": {
+    "genres": [
+      "Rhythm"
+    ],
+    "mechanics": [
+      "Rhythm timing",
+      "Local multiplayer"
+    ]
+  },
+  "36": {
+    "genres": [
+      "Metroidvania",
+      "Action",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat",
+      "Boss fights",
+      "Time manipulation",
+      "Interconnected world"
+    ]
+  },
+  "37": {
+    "genres": [
+      "Adventure",
+      "Simulation"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Crafting"
+    ]
+  },
+  "38": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Story",
+      "Party progression"
+    ]
+  },
+  "39": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "40": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "41": {
+    "genres": [
+      "Metroidvania",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Story",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "42": {
+    "genres": [
+      "Metroidvania",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Story",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "43": {
+    "genres": [
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "44": {
+    "genres": [
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "45": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Run-based"
+    ]
+  },
+  "46": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "47": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "48": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "49": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "50": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "51": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "52": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Boss fights",
+      "Run-based"
+    ]
+  },
+  "53": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "54": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "55": {
+    "genres": [
+      "Action"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "56": {
+    "genres": [
+      "Action"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "57": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "58": {
+    "genres": [
+      "Puzzle",
+      "Co-op"
+    ],
+    "mechanics": [
+      "Co-op",
+      "Puzzle solving"
+    ]
+  },
+  "59": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "60": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "61": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Cozy"
+    ]
+  },
+  "62": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "3D platforming"
+    ]
+  },
+  "63": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "3D platforming"
+    ]
+  },
+  "64": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "65": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "66": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "67": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Motion controls",
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "68": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "69": {
+    "genres": [
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Puzzle solving",
+      "Precision aiming",
+      "Local multiplayer"
+    ]
+  },
+  "70": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "71": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "72": {
+    "genres": [
+      "Metroidvania",
+      "Action"
+    ],
+    "mechanics": [
+      "Permanent progression",
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "73": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Open world"
+    ]
+  },
+  "74": {
+    "genres": [
+      "Platformer",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "75": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "76": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "77": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "78": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "79": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere"
+    ]
+  },
+  "80": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere"
+    ]
+  },
+  "81": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere"
+    ]
+  },
+  "82": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Minigames",
+      "Local multiplayer"
+    ]
+  },
+  "83": {
+    "genres": [
+      "RPG",
+      "Strategy"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Tactical combat",
+      "Party progression"
+    ]
+  },
+  "84": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "85": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Story",
+      "Party progression"
+    ]
+  },
+  "86": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "87": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "88": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "89": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "90": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "91": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "92": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "93": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "94": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "95": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "96": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "97": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "98": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Minigames",
+      "Local multiplayer"
+    ]
+  },
+  "99": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "100": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "101": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "102": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "103": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "104": {
+    "genres": [
+      "Platformer",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Puzzle solving",
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "105": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "106": {
+    "genres": [
+      "Simulation",
+      "Rhythm"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "107": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "108": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "109": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "110": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "111": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "112": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "113": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "114": {
+    "genres": [
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "115": {
+    "genres": [
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "116": {
+    "genres": [
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "117": {
+    "genres": [
+      "Adventure",
+      "Action",
+      "Shooter",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "118": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure",
+      "Story",
+      "Open world"
+    ]
+  },
+  "119": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "120": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story"
+    ]
+  },
+  "121": {
+    "genres": [
+      "Simulation"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "122": {
+    "genres": [
+      "RPG",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "123": {
+    "genres": [
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Run-based"
+    ]
+  },
+  "124": {
+    "genres": [
+      "Metroidvania",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "125": {
+    "genres": [
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "126": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Timed challenges",
+      "Minigames"
+    ]
+  },
+  "127": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "128": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Boss fights"
+    ]
+  },
+  "129": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere"
+    ]
+  },
+  "130": {
+    "genres": [
+      "Party",
+      "Co-op"
+    ],
+    "mechanics": [
+      "Co-op",
+      "Time management",
+      "Level-based progression"
+    ]
+  },
+  "131": {
+    "genres": [
+      "Party",
+      "Co-op"
+    ],
+    "mechanics": [
+      "Co-op",
+      "Time management",
+      "Level-based progression"
+    ]
+  },
+  "132": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Story"
+    ]
+  },
+  "133": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Story"
+    ]
+  },
+  "134": {
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Story"
+    ]
+  },
+  "135": {
+    "genres": [
+      "RPG",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Story"
+    ]
+  },
+  "136": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "137": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "138": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "139": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "140": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "141": {
+    "genres": [
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "142": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "143": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "144": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "145": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "146": {
+    "genres": [
+      "Adventure",
+      "RPG"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Open world"
+    ]
+  },
+  "147": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "148": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "149": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "150": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "151": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "152": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "153": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Creature collecting",
+      "Exploration",
+      "Permanent progression"
+    ]
+  },
+  "154": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Story",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "155": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Level-based progression",
+      "Platforming",
+      "Combat"
+    ]
+  },
+  "156": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "157": {
+    "genres": [
+      "Adventure",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "158": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "159": {
+    "genres": [
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "160": {
+    "genres": [
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Combat"
+    ]
+  },
+  "161": {
+    "genres": [
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Combat"
+    ]
+  },
+  "162": {
+    "genres": [
+      "Simulation"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "163": {
+    "genres": [
+      "RPG",
+      "Action"
+    ],
+    "mechanics": [
+      "Combat",
+      "Crafting"
+    ]
+  },
+  "164": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "165": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "166": {
+    "genres": [
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story"
+    ]
+  },
+  "167": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat"
+    ]
+  },
+  "168": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat"
+    ]
+  },
+  "169": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat"
+    ]
+  },
+  "170": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "171": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "172": {
+    "genres": [
+      "Adventure"
+    ],
+    "mechanics": []
+  },
+  "173": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "174": {
+    "genres": [
+      "Platformer",
+      "Action"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "175": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Atmosphere"
+    ]
+  },
+  "176": {
+    "genres": [
+      "Metroidvania",
+      "Action",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Combat",
+      "Boss fights",
+      "Parry-based combat",
+      "Atmosphere"
+    ]
+  },
+  "177": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "178": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story",
+      "Crafting"
+    ]
+  },
+  "179": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "180": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "181": {
+    "genres": [
+      "Adventure",
+      "Simulation"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure",
+      "Crafting",
+      "Open world"
+    ]
+  },
+  "182": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "183": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "184": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "185": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "186": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ]
+  },
+  "187": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "188": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "189": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "190": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "191": {
+    "genres": [
+      "Racing"
+    ],
+    "mechanics": [
+      "Racing",
+      "Competitive multiplayer"
+    ]
+  },
+  "192": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "193": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "3D platforming"
+    ]
+  },
+  "194": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Local multiplayer",
+      "Board game"
+    ]
+  },
+  "195": {
+    "genres": [
+      "RPG"
+    ],
+    "mechanics": [
+      "Turn-based combat",
+      "Story",
+      "Party progression"
+    ]
+  },
+  "196": {
+    "genres": [
+      "Sports"
+    ],
+    "mechanics": [
+      "Sports",
+      "Competitive multiplayer"
+    ]
+  },
+  "197": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "198": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "3D platforming"
+    ]
+  },
+  "199": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Precision platforming"
+    ]
+  },
+  "200": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "201": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "RPG",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Story"
+    ]
+  },
+  "202": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "203": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "204": {
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "205": {
+    "genres": [
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Story"
+    ]
+  },
+  "206": {
+    "genres": [
+      "Narrative"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "207": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Precision platforming",
+      "Atmosphere"
+    ]
+  },
+  "208": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "209": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Crafting",
+      "Open world"
+    ]
+  },
+  "210": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere"
+    ]
+  },
+  "211": {
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere"
+    ]
+  },
+  "212": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Crafting",
+      "Open world"
+    ]
+  },
+  "213": {
+    "genres": [
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Open world"
+    ]
+  },
+  "214": {
+    "genres": [
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Open world"
+    ]
+  },
+  "215": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Story"
+    ]
+  },
+  "216": {
+    "genres": [
+      "Platformer",
+      "Action",
+      "Roguelike"
+    ],
+    "mechanics": [
+      "Combat",
+      "Run-based"
+    ]
+  },
+  "217": {
+    "genres": [
+      "Action"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "218": {
+    "genres": [
+      "Adventure",
+      "Action",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "219": {
+    "genres": [
+      "Party"
+    ],
+    "mechanics": [
+      "Minigames",
+      "Arcade challenges"
+    ]
+  },
+  "220": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "221": {
+    "genres": [
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "222": {
+    "genres": [
+      "Action"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "223": {
+    "genres": [
+      "Action"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "224": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "225": {
+    "genres": [
+      "Metroidvania",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Combat"
+    ]
+  },
+  "226": {
+    "genres": [
+      "RPG",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Story",
+      "Combat"
+    ]
+  },
+  "227": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Cozy"
+    ]
+  },
+  "228": {
+    "genres": [
+      "Platformer",
+      "Adventure"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "229": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "230": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression"
+    ]
+  },
+  "231": {
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Cozy",
+      "Low pressure"
+    ]
+  },
+  "232": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "233": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Story",
+      "Combat",
+      "Boss fights"
+    ]
+  },
+  "234": {
+    "genres": [
+      "Action",
+      "Shooter"
+    ],
+    "mechanics": [
+      "Combat"
+    ]
+  },
+  "235": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "236": {
+    "genres": [
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "237": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Action",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Story",
+      "Combat"
+    ]
+  },
+  "238": {
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration"
+    ]
+  },
+  "239": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "240": {
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Narrative"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Atmosphere",
+      "Cozy",
+      "Low pressure",
+      "Story"
+    ]
+  },
+  "241": {
+    "genres": [
+      "Adventure",
+      "Strategy"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Atmosphere",
+      "Cozy",
+      "Story"
+    ]
+  },
+  "242": {
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Puzzle",
+      "Co-op"
+    ],
+    "mechanics": [
+      "Exploration"
+    ]
+  },
+  "243": {
+    "genres": [
+      "Metroidvania",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "mechanics": [
+      "Exploration",
+      "Permanent progression",
+      "Precision platforming",
+      "Atmosphere",
+      "Combat",
+      "Boss fights"
+    ]
+  }
+}

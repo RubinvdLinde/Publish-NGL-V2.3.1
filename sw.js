@@ -1,20 +1,12 @@
-const SHELL_CACHE='ngl-shell-v231';
-const OFFLINE_COVER_CACHE='ngl-manual-covers-v1';
-const SHELL=['./','index.html','styles.css','app.js','manifest.webmanifest','data/games.json','data/tier-order.json','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','branding/ngl-logo.png','console-images/nintendo-switch.jpg','console-images/nintendo-switch-2.jpg','console-images/super-nintendo.jpg','console-images/nintendo-wii.jpg','console-images/nintendo-wii-u.jpg','console-images/game-boy.jpg','console-images/nintendo-gamecube.jpg'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL_CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ngl-shell-')&&k!==SHELL_CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{
-  if(e.request.method!=='GET')return;
-  const url=new URL(e.request.url);
-  if(url.pathname.includes('/covers/')){
-    e.respondWith(fetch(e.request).catch(async()=>{
-      const c=await caches.open(OFFLINE_COVER_CACHE);
-      return (await c.match(e.request)) || Response.error();
-    }));
-    return;
-  }
-  e.respondWith(fetch(e.request,{cache:'no-store'}).then(res=>{
-    if(res.ok){const copy=res.clone();caches.open(SHELL_CACHE).then(c=>c.put(e.request,copy));}
-    return res;
-  }).catch(()=>caches.match(e.request).then(r=>r||caches.match('index.html'))));
+/* NGL 3.0: network-first data, precise offline fallback, no automatic cover download. */
+const VERSION='3.0.1', SHELL='ngl-shell-v301', COVER_CACHE='ngl-manual-covers-v1';
+const versioned=['styles.css','ngl-v3.css','ngl-core.js','ngl-sync.js','app.js','manifest.webmanifest','data/games.json','data/tier-order.json','data/game-tags.json','data/cover-index.json','data/ngl-release.json'];
+const assets=['index.html','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','branding/ngl-logo.png','console-images/nintendo-switch.jpg','console-images/nintendo-switch-2.jpg','console-images/super-nintendo.jpg','console-images/nintendo-wii.jpg','console-images/nintendo-wii-u.jpg','console-images/game-boy.jpg','console-images/nintendo-gamecube.jpg'];
+const scope=new URL(self.registration.scope),abs=p=>new URL(p,scope).href;
+self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(SHELL);await c.addAll([...assets.map(abs),...versioned.map(p=>abs(p+'?v='+VERSION))].map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting()})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();for(const k of await caches.keys())if(k.startsWith('ngl-shell-')&&k!==SHELL)await caches.delete(k)})()));
+self.addEventListener('fetch',e=>{const req=e.request,url=new URL(req.url);if(req.method!=='GET'||url.origin!==scope.origin||!url.pathname.startsWith(scope.pathname))return;const path=decodeURIComponent(url.pathname.slice(scope.pathname.length));
+ if(path.startsWith('covers/')||path.startsWith('thumbnails/')){e.respondWith((async()=>{try{const r=await fetch(req);if(r.ok)return r;return (await (await caches.open(COVER_CACHE)).match(req))||r}catch{return (await (await caches.open(COVER_CACHE)).match(req))||Response.error()}})());return;}
+ if(req.mode!=='navigate'&&!versioned.includes(path)&&!assets.includes(path))return;
+ e.respondWith((async()=>{const c=await caches.open(SHELL);try{const r=await fetch(req,{cache:'no-store'});if(r.ok){try{await c.put(req,r.clone());if(req.mode==='navigate')await c.put(abs('index.html'),r.clone())}catch{}return r}const fallback=await c.match(req);return fallback||r}catch{const exact=await c.match(req);if(exact)return exact;if(req.mode==='navigate')return (await c.match(abs('index.html')))||Response.error();if(versioned.includes(path))return (await c.match(abs(path+'?v='+VERSION)))||Response.error();return (await c.match(abs(path)))||Response.error()}})());
 });
