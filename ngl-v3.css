@@ -4,5 +4,8 @@
 @media(max-width:360px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats-grid.compact .stat{padding:8px}.nav-btn{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-/* V3.0.1 incoming purchases */
+/* V3.0.2 incoming purchases */
 .incoming-summary{display:flex;align-items:center;justify-content:space-between;gap:12px}.incoming-summary h2{font-size:16px;margin:0}.incoming-summary button{flex:none;font-size:12px}.wish-top{justify-content:flex-start;align-items:flex-start}.wish-top img{width:68px;aspect-ratio:2/3;object-fit:cover;border-radius:9px;background:var(--panel2);flex:none}.wish-copy{min-width:0;flex:1}.wish-copy h3{overflow-wrap:anywhere}.wish-heading{margin-top:22px}.import-orders{background:var(--panel2);padding:10px 13px;font-size:13px}.wish-entry .tag{display:inline-block;margin:3px 0}.wish-entry .tag{white-space:normal}
+
+/* V3.0.2 year-level history */
+.history-entry{display:flex;gap:12px;align-items:flex-start}.history-entry>img{width:58px;aspect-ratio:2/3;object-fit:cover;border-radius:8px;flex:none;background:var(--panel2)}.journal-copy{min-width:0;flex:1}.history-entry h3{overflow-wrap:anywhere}#previewSetupBanner button{margin-top:10px}#homeIncoming .section-head h2{font-size:17px}

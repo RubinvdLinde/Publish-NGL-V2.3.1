@@ -1,5 +1,5 @@
 /* NGL 3.0: network-first data, precise offline fallback, no automatic cover download. */
-const VERSION='3.0.1', SHELL='ngl-shell-v301', COVER_CACHE='ngl-manual-covers-v1';
+const VERSION='3.0.3', SHELL='ngl-shell-v303', COVER_CACHE='ngl-manual-covers-v1';
 const versioned=['styles.css','ngl-v3.css','ngl-core.js','ngl-sync.js','app.js','manifest.webmanifest','data/games.json','data/tier-order.json','data/game-tags.json','data/cover-index.json','data/ngl-release.json'];
 const assets=['index.html','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','branding/ngl-logo.png','console-images/nintendo-switch.jpg','console-images/nintendo-switch-2.jpg','console-images/super-nintendo.jpg','console-images/nintendo-wii.jpg','console-images/nintendo-wii-u.jpg','console-images/game-boy.jpg','console-images/nintendo-gamecube.jpg'];
 const scope=new URL(self.registration.scope),abs=p=>new URL(p,scope).href;

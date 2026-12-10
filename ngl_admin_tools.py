@@ -55,7 +55,7 @@ def build_index(root,output=None,quiet=False):
         except Exception as e: errors.append(f"#{g['id']} {g['title']}: {e}")
         if not quiet and (n%25==0 or n==len(games)):print(f'Optimised thumbnails: {n}/{len(games)}',flush=True)
     if errors: raise ValueError('Cover validation failed:\n'+'\n'.join(errors))
-    write_json(output/'data/cover-index.json',idx);write_json(output/'data/ngl-release.json',{'version':'3.0.1','libraryGeneratedAt':now(),'games':len(games),'libraryHash':hash_file(root/'data/games.json')})
+    write_json(output/'data/cover-index.json',idx);write_json(output/'data/ngl-release.json',{'version':'3.0.2','libraryGeneratedAt':now(),'games':len(games),'libraryHash':hash_file(root/'data/games.json')})
     return idx
 def update_index(root,games,changed_ids):
     try: idx=read_json(root/'data/cover-index.json')
@@ -65,7 +65,7 @@ def update_index(root,games,changed_ids):
         if i in changed_ids or i not in idx or idx[i].get('cover')!=g.get('cover') or idx[i].get('version')!=str(g.get('coverVersion') or '1'):
             idx[i]=make_thumb(g,root,root)
     idx={str(g['id']):idx[str(g['id'])] for g in games if str(g['id']) in idx}
-    write_json(root/'data/cover-index.json',idx);write_json(root/'data/ngl-release.json',{'version':'3.0.1','libraryGeneratedAt':now(),'games':len(games),'libraryHash':hash_file(root/'data/games.json')})
+    write_json(root/'data/cover-index.json',idx);write_json(root/'data/ngl-release.json',{'version':'3.0.2','libraryGeneratedAt':now(),'games':len(games),'libraryHash':hash_file(root/'data/games.json')})
     return idx
 def validate(root):
     games,tiers=read_library(root);ids={str(g['id']) for g in games};order=[str(i) for t in TIERS for i in tiers[t]];errors=[];warnings=[]

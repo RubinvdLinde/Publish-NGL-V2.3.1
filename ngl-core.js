@@ -68,17 +68,19 @@ function effective(base,s,tags={}){
  for(const g of raw){const id=String(g.id);if(map.has(id))continue;const ov=s.overrides[id]||{};const merged={...g,...ov,id,...(tierInfo.get(id)||{tier:'U',tierRank:null,overallRank:null})};merged.genres=Array.isArray(merged.genres)?merged.genres:tags[id]?.genres||[];merged.mechanics=Array.isArray(merged.mechanics)?merged.mechanics:tags[id]?.mechanics||[];merged.collector=Object.hasOwn(ov,'collector')?{...(ov.collector||{})}:{...(g.collector||{})};map.set(id,merged)}
  return [...map.values()];
 }
+const SWITCH_GROUP='switch-family';
+const platformMatches=(g,p)=>!p||(p===SWITCH_GROUP?['NS','NS2'].includes(g.platformCode)||['Nintendo Switch','Nintendo Switch 2'].includes(g.platform):g.platform===p);
 const MOODS={adventure:['Exploration','Permanent progression','Adventure','Metroidvania'],platforming:['Platforming','Precision platforming','3D platforming','Metroidvania'],relaxing:['Cozy','Low pressure','Simulation','Puzzle'],story:['Story','Atmosphere','Narrative','RPG'],action:['Combat','Action','Boss fights'],puzzle:['Puzzle','Strategy'],any:[]};
 function recommend(games,{mood='any',max=0,platform='',excludeRuns=true,shortlist=[],includeStarted=false}={}){
  const pref={};const rated=games.filter(g=>num(g.score)!==null||g.status==='dropped'||['S','A','D','E'].includes(g.tier));
  for(const g of rated){const score=num(g.score),w=score===null?(g.status==='dropped'?-0.7:({S:1,A:.5,D:-.5,E:-.8}[g.tier]||0)):Math.max(-1,Math.min(1,(score-75)/20));for(const tag of new Set([...g.genres,...g.mechanics])){const v=pref[tag]||{sum:0,n:0};v.sum+=w;v.n++;pref[tag]=v}}
  const desired=MOODS[mood]||[];
- return games.filter(g=>g.status==='unplayed'||(includeStarted&&['playing','active'].includes(g.status))).filter(g=>!platform||g.platform===platform).filter(g=>!excludeRuns||!g.mechanics.includes('Run-based')).filter(g=>!max||(num(g.mainExtra)!==null&&num(g.mainExtra)>0&&num(g.mainExtra)<=max)).map(g=>{
+ return games.filter(g=>g.status==='unplayed'||(includeStarted&&['playing','active'].includes(g.status))).filter(g=>platformMatches(g,platform)).filter(g=>!excludeRuns||!g.mechanics.includes('Run-based')).filter(g=>!max||(num(g.mainExtra)!==null&&num(g.mainExtra)>0&&num(g.mainExtra)<=max)).map(g=>{
   const tags=[...new Set([...g.genres,...g.mechanics])];const hits=tags.filter(t=>desired.includes(t));const affinity=tags.map(t=>({tag:t,w:pref[t]?pref[t].sum/(pref[t].n+3):0})).sort((a,b)=>b.w-a.w);const fav=affinity.filter(x=>x.w>.08).slice(0,3);const aff=affinity.length?affinity.reduce((a,x)=>a+x.w,0)/Math.sqrt(affinity.length):0;const meta=num(g.metaScore);const score=50+(meta===null?0:(meta-75)*.35)+aff*28+hits.length*9+(shortlist.includes(g.id)?5:0)-(desired.length&&!hits.length?20:0);
   return {game:g,score,reasons:[hits.length?`Matches your mood: ${hits.join(', ')}`:null,fav.length?`Similar to games you rate highly: ${fav.map(x=>x.tag).join(', ')}`:null,meta!==null?`Metacritic ${meta}`:null,tags.length?null:'Tags not yet added'].filter(Boolean)};
  }).sort((a,b)=>b.score-a.score||a.game.title.localeCompare(b.game.title));
 }
 const localDate=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-const api={TIERS,STATUS,KEY,LEGACY,blank,migrate,parseBackup,validateBase,merge,effective,move,setShortlist,setField,setItem,stamp,recommend,MOODS,num,uid,clone,equal,localDate};
+const api={TIERS,STATUS,KEY,LEGACY,blank,migrate,parseBackup,validateBase,merge,effective,move,setShortlist,setField,setItem,stamp,recommend,MOODS,SWITCH_GROUP,platformMatches,num,uid,clone,equal,localDate};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.NGLCore=api;
 })(globalThis);
