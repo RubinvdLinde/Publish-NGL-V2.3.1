@@ -3531,7 +3531,18 @@
     "completionist": 10.5,
     "timePlayed": 8,
     "notes": "",
-    "coverVersion": "cd6c9ec060"
+    "coverVersion": "a6be14c7f2ac",
+    "genres": [
+      "Platformer"
+    ],
+    "mechanics": [
+      "Platforming",
+      "Level-based progression",
+      "Co-op"
+    ],
+    "metaSource": "",
+    "timeSource": "",
+    "coverSource": "Uploaded image"
   },
   {
     "id": "187",
