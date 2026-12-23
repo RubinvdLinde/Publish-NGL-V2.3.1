@@ -1,5 +1,5 @@
 'use strict';
-const C=NGLCore, APP_VERSION='3.1.1', TIERS=C.TIERS, STATUS=C.STATUS;
+const C=NGLCore, APP_VERSION='3.2.0', TIERS=C.TIERS, STATUS=C.STATUS;
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enc=s=>encodeURIComponent(String(s));
